@@ -46,15 +46,24 @@ jobs:
         run: python -m unittest discover -s tests -q
 
       - name: Make sure the data branch exists
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -eu
+          repo_url="https://github.com/${GITHUB_REPOSITORY}.git"
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          if git -c http.extraheader="$auth" ls-remote --exit-code --heads "$repo_url" scanner-data >/dev/null 2>&1; then
+            echo "scanner-data already exists"
+            exit 0
+          fi
+          echo "Creating the scanner-data branch"
+          init_dir="$(mktemp -d)"
+          cd "$init_dir"
+          git init -q -b scanner-data
           git config user.name "corefetch-scanner[bot]"
           git config user.email "corefetch-scanner@users.noreply.github.com"
-          if ! git ls-remote --exit-code --heads origin scanner-data >/dev/null 2>&1; then
-            git switch --orphan scanner-data
-            git commit --allow-empty -m "Initialise scanner data"
-            git push origin scanner-data
-            git switch -
-          fi
+          git commit -q --allow-empty -m "Initialise scanner data"
+          git -c http.extraheader="$auth" push "$repo_url" scanner-data
 
       - uses: actions/checkout@v4
         with:
@@ -80,7 +89,10 @@ jobs:
       - name: Save results
         if: always()
         run: |
+          if [ ! -d data/.git ]; then echo "No data checkout, nothing to save"; exit 0; fi
           cd data
+          git config user.name "corefetch-scanner[bot]"
+          git config user.email "corefetch-scanner@users.noreply.github.com"
           if [ -f results.json ]; then
             git add results.json
             if ! git diff --cached --quiet; then
