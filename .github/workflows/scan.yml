@@ -1,0 +1,109 @@
+name: Scan catalog
+
+# No schedule on purpose. The scan starts when the CoreFetch catalog publishes a change
+# (it triggers this workflow), or manually from the Actions tab.
+on:
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: "VirusTotal requests allowed in this run (free key: 500 per day)"
+        default: "450"
+      limit:
+        description: "Scan at most N apps (0 = all that need it)"
+        default: "0"
+      rescan_days:
+        description: "Re-check results older than N days (0 = never)"
+        default: "30"
+      upload:
+        description: "Upload files VirusTotal has never seen (true or false)"
+        default: "true"
+
+# One scan at a time: extra triggers wait instead of running in parallel.
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -q
+
+      - name: Make sure the data branch exists
+        run: |
+          git config user.name "corefetch-scanner[bot]"
+          git config user.email "corefetch-scanner@users.noreply.github.com"
+          if ! git ls-remote --exit-code --heads origin scanner-data >/dev/null 2>&1; then
+            git switch --orphan scanner-data
+            git commit --allow-empty -m "Initialise scanner data"
+            git push origin scanner-data
+            git switch -
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: scanner-data
+          path: data
+
+      - name: Scan
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          CATALOG_URL: ${{ vars.CATALOG_URL }}
+          MAX_REQUESTS: ${{ inputs.max_requests || '450' }}
+          LIMIT: ${{ inputs.limit || '0' }}
+          RESCAN_DAYS: ${{ inputs.rescan_days || '30' }}
+          UPLOAD: ${{ inputs.upload || 'true' }}
+        run: |
+          extra=""
+          if [ "$UPLOAD" = "false" ]; then extra="--no-upload"; fi
+          python -m scanner run \
+            --catalog "${CATALOG_URL:-https://corefetch.siwane.xyz/catalog.json}" \
+            --results data/results.json \
+            --max-requests "$MAX_REQUESTS" --limit "$LIMIT" --rescan-days "$RESCAN_DAYS" $extra
+
+      - name: Save results
+        if: always()
+        run: |
+          cd data
+          if [ -f results.json ]; then
+            git add results.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Update scan results"
+              git push origin HEAD:scanner-data
+            fi
+          fi
+
+      - name: Build the page
+        if: always() && hashFiles('data/results.json') != ''
+        run: |
+          mkdir -p _site
+          cp site/* _site/
+          cp data/results.json _site/results.json
+
+      - uses: actions/configure-pages@v5
+        if: always() && hashFiles('data/results.json') != ''
+
+      - uses: actions/upload-pages-artifact@v3
+        if: always() && hashFiles('data/results.json') != ''
+        with:
+          path: _site
+
+      - id: pages
+        uses: actions/deploy-pages@v4
+        if: always() && hashFiles('data/results.json') != ''

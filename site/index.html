@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoreFetch Scanner</title>
+<meta name="description" content="VirusTotal results for the apps listed in the CoreFetch catalog.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">CF</span><span data-i18n="title">CoreFetch Scanner</span></a>
+    <nav>
+      <a href="https://corefetch.siwane.xyz/" data-i18n="store">Store</a>
+      <button id="lang" type="button" aria-label="Language">العربية</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 data-i18n="heading">VirusTotal results for the CoreFetch catalog</h1>
+    <p data-i18n="intro">Apps published on GitHub and GitLab are checked against VirusTotal when a new release appears. The grade shows how many engines flagged the file. It is information, not a verdict: one detection from one engine is often a false positive. The decision to install always stays with you.</p>
+    <p class="meta" id="meta" aria-live="polite"></p>
+  </section>
+
+  <section class="cards" id="cards" aria-label="Summary"></section>
+
+  <section class="tools">
+    <input id="q" type="search" autocomplete="off" data-i18n-placeholder="search" placeholder="Search by name, package or repository">
+    <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+  </section>
+
+  <p id="status" class="status" aria-live="polite"></p>
+  <ul id="list" class="list"></ul>
+
+  <p class="note" data-i18n="note">Grades: clean = no detections, low = 1 to 2, medium = 3 to 5, high = 6 or more. "Waiting" means the file was sent to VirusTotal and the report is not ready yet. Results are valid for the release listed.</p>
+</main>
+
+<footer class="wrap foot">
+  <span data-i18n="footer">Open source, Apache-2.0. Not affiliated with VirusTotal.</span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
