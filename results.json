@@ -2190,7 +2190,7 @@
   {
    "apkSize": 12450619,
    "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.3/AuraOS-Tweaks-v4.3-arm64-v8a-armeabi-v7a.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v4.3|https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.3/AuraOS-Tweaks-v4.3-arm64-v8a-armeabi-v7a.apk|12450619",
@@ -3328,7 +3328,7 @@
   {
    "apkSize": 57658847,
    "apkUrl": "https://github.com/pkunajak/DebloatMyPhone/releases/download/v1.0.0/DebloatMyPhone.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.0.0|https://github.com/pkunajak/DebloatMyPhone/releases/download/v1.0.0/DebloatMyPhone.apk|57658847",
@@ -5342,7 +5342,7 @@
   {
    "apkSize": 7690797,
    "apkUrl": "https://github.com/dzul019/Termon-Source/releases/download/v1.0.0-b1/Termon-v1.0.0-release.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.0.0-b1|https://github.com/dzul019/Termon-Source/releases/download/v1.0.0-b1/Termon-v1.0.0-release.apk|7690797",
@@ -5919,7 +5919,7 @@
   {
    "apkSize": 5499032,
    "apkUrl": "https://github.com/arpanjot-coding/AVault/releases/download/v2.1.0/AVault-v2.1.0.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.1.0|https://github.com/arpanjot-coding/AVault/releases/download/v2.1.0/AVault-v2.1.0.apk|5499032",
@@ -5988,7 +5988,7 @@
   {
    "apkSize": 81638645,
    "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-dolphy-release.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.0.57|https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-dolphy-release.apk|81638645",
@@ -6002,7 +6002,7 @@
   {
    "apkSize": 22204263,
    "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-manager-arm64-v8a-release.apk",
-   "checkedAt": "2026-12-22T11:34:34Z",
+   "checkedAt": "2026-12-22T11:55:05Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.0.57|https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-manager-arm64-v8a-release.apk|22204263",
@@ -11989,8 +11989,8 @@
    "vtUrl": "https://www.virustotal.com/gui/file/584a70a9a2430b2489d5fe8cf6af513cfc77b0efd5315aa2754eb41d779df32f"
   }
  ],
- "catalogGeneratedAt": "2026-12-22T11:31:33.709666+00:00",
- "generatedAt": "2026-12-22T11:47:31Z",
+ "catalogGeneratedAt": "2026-12-22T11:46:28.233506+00:00",
+ "generatedAt": "2026-12-22T11:55:07Z",
  "schemaVersion": 1,
  "tool": "corefetch-scanner/0.1.0"
 }
