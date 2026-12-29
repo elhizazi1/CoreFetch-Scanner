@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 
 from . import __version__
 from .catalog import Target
+from .fetch import LARGE_UPLOAD_LIMIT
 
 SCHEMA_VERSION = 1
 # status: scanned | pending | not_found | too_large | error
@@ -52,7 +53,7 @@ def index(results: dict) -> dict[str, dict]:
     return {f"{e['package']}|{e['distribution']}": e for e in results.get("apps", [])}
 
 
-def save(path: str, entries: dict[str, dict], catalog_generated_at: str, now: datetime) -> None:
+def save(path: str, entries: dict[str, dict], catalog_generated_at: str, now: datetime, summary: dict | None = None) -> None:
     document = {
         "schemaVersion": SCHEMA_VERSION,
         "generatedAt": iso(now),
@@ -60,6 +61,8 @@ def save(path: str, entries: dict[str, dict], catalog_generated_at: str, now: da
         "tool": f"corefetch-scanner/{__version__}",
         "apps": [entries[k] for k in sorted(entries)],
     }
+    if summary is not None:
+        document["summary"] = summary
     directory = os.path.dirname(os.path.abspath(path))
     os.makedirs(directory, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=directory, suffix=".tmp")
@@ -69,25 +72,46 @@ def save(path: str, entries: dict[str, dict], catalog_generated_at: str, now: da
     os.replace(tmp, path)
 
 
-def plan(targets: list[Target], previous: dict[str, dict], now: datetime, rescan_days: int):
-    """Split work into: full (download + hash + lookup) and lookup (hash already known).
+def matches(target: Target, entry: dict) -> bool:
+    return (entry.get("fingerprint") == target.fingerprint
+            and (not target.expected_sha256 or not entry.get("sha256")
+                 or entry["sha256"].lower() == target.expected_sha256))
 
-    Order: new or changed releases first, then entries waiting for analysis, then stale ones.
-    """
-    full, pending, stale = [], [], []
+
+def plan(targets: list[Target], previous: dict[str, dict], now: datetime,
+         rescan_days: int, upload: bool = True):
+    """Prioritize existing pending reports, new releases, retryable failures, then old reports."""
+    new, retry, pending, stale = [], [], [], []
     limit = now - timedelta(days=rescan_days) if rescan_days > 0 else None
+
+    def due(old, hours):
+        return old.get("checkedAt", "") <= iso(now - timedelta(hours=hours))
+
     for target in targets:
         old = previous.get(target.key)
-        if old is None or old.get("fingerprint") != target.fingerprint:
-            full.append(target)
-        elif old.get("status") == "too_large":
+        if old is None or not matches(target, old):
+            new.append(target)
             continue
-        elif old.get("status") == "not_found" and old.get("sha256"):
-            # Seen nowhere on VirusTotal and not uploaded: look again at most once a day.
-            if old.get("checkedAt", "") < iso(now - timedelta(days=1)):
-                pending.append(target)
-        elif old.get("status") in RETRY_STATUSES:
-            (pending if old.get("sha256") else full).append(target)
-        elif limit and old.get("checkedAt", "") < iso(limit):
+        state = old.get("status")
+        if state == "pending":
+            attempts = old.get("pollAttempts", 0)
+            hours = min(24, 2 ** min(5, max(0, attempts))) if isinstance(attempts, int) else 1
+            if due(old, hours):
+                (pending if old.get("sha256") else retry).append(target)
+        elif state == "too_large":
+            # Revisit legacy 32 MB exclusions once large uploads are enabled.
+            if upload and not old.get("sizeLimitExceeded") and 0 < old.get("apkSize", target.apk_size) <= LARGE_UPLOAD_LIMIT:
+                retry.append(target)
+            elif old.get("sha256") and due(old, 168):
+                stale.append(target)
+        elif state == "not_found":
+            if old.get("uploadDeferred") or due(old, 24):
+                (retry if upload or not old.get("sha256") else pending).append(target)
+        elif state == "error":
+            if due(old, 4):
+                retry.append(target)
+        elif state == "scanned" and limit and old.get("checkedAt", "") < iso(limit):
             stale.append(target)
-    return full, pending, stale
+    pending.sort(key=lambda t: previous[t.key].get("checkedAt", ""))
+    retry.sort(key=lambda t: previous[t.key].get("checkedAt", ""))
+    return new + retry, pending, stale

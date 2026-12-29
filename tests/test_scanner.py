@@ -75,7 +75,7 @@ class ResultsTests(unittest.TestCase):
         previous = {
             "changed|github": {"fingerprint": target("changed", "v1").fingerprint, "status": "scanned", "sha256": SHA},
             "pending|github": {"fingerprint": t_pending.fingerprint, "status": "pending", "sha256": SHA,
-                               "checkedAt": res.iso(NOW)},
+                               "checkedAt": res.iso(NOW - timedelta(hours=2))},
             "stale|github": {"fingerprint": t_stale.fingerprint, "status": "scanned", "sha256": SHA,
                              "checkedAt": res.iso(old)},
             "fresh|github": {"fingerprint": t_fresh.fingerprint, "status": "scanned", "sha256": SHA,
@@ -83,7 +83,7 @@ class ResultsTests(unittest.TestCase):
             "big|github": {"fingerprint": t_big.fingerprint, "status": "too_large", "sha256": SHA},
         }
         full, pending, stale = res.plan([t_new, t_changed, t_pending, t_stale, t_fresh, t_big], previous, NOW, 30)
-        self.assertEqual([t.package for t in full], ["new", "changed"])
+        self.assertEqual([t.package for t in full], ["new", "changed", "big"])
         self.assertEqual([t.package for t in pending], ["pending"])
         self.assertEqual([t.package for t in stale], ["stale"])
 
@@ -92,7 +92,7 @@ class ResultsTests(unittest.TestCase):
         entry = {"fingerprint": t.fingerprint, "status": "not_found", "sha256": SHA, "checkedAt": res.iso(NOW)}
         self.assertEqual(res.plan([t], {t.key: entry}, NOW, 0), ([], [], []))
         entry["checkedAt"] = res.iso(NOW - timedelta(days=2))
-        self.assertEqual(len(res.plan([t], {t.key: entry}, NOW, 0)[1]), 1)
+        self.assertEqual(len(res.plan([t], {t.key: entry}, NOW, 0, upload=False)[1]), 1)
 
     def test_save_is_sorted_and_loadable(self):
         with tempfile.TemporaryDirectory() as d:
@@ -199,11 +199,14 @@ class FetchTests(unittest.TestCase):
             fetch.discard(got)
         self.assertFalse(os.path.exists(got.path))
 
-    def test_large_file_is_hashed_but_not_kept(self):
+    def test_large_file_is_hashed_and_kept_for_upload(self):
         data = b"x" * (fetch.UPLOAD_LIMIT + 10)
         got = fetch.download("https://github.com/x", open_url=lambda u: self.Response(data, length=False))
-        self.assertIsNone(got.path)
-        self.assertEqual(got.sha256, hashlib.sha256(data).hexdigest())
+        try:
+            self.assertTrue(got.path and os.path.exists(got.path))
+            self.assertEqual(got.sha256, hashlib.sha256(data).hexdigest())
+        finally:
+            fetch.discard(got)
 
     def test_size_cap_and_empty_and_errors(self):
         with self.assertRaises(fetch.FetchError):
@@ -274,7 +277,7 @@ class RunnerTests(unittest.TestCase):
         entry = scan_full(target(), FakeVT({}), True, "T", broken)
         self.assertEqual(entry["status"], "error")
 
-    def test_run_scans_new_then_pending_and_stops_on_quota(self):
+    def test_run_scans_pending_then_new_and_stops_on_quota(self):
         targets = [target("a"), target("b"), target("c")]
         previous = {"c|github": {"package": "c", "distribution": "github", "fingerprint": targets[2].fingerprint,
                                  "status": "pending", "sha256": "c" * 64, "checkedAt": "2026-12-20T00:00:00Z"}}
@@ -283,12 +286,12 @@ class RunnerTests(unittest.TestCase):
         logs = []
         summary = run(targets, previous, vt, now=NOW, save=lambda e: saved.append(dict(e)),
                       download=fake_download(), log=logs.append)
-        # a is done (1 request), b hits the budget on its lookup? b uses request 2, then c's lookup is refused.
+        # c is polled first, a uses the second request; b remains unprocessed.
         self.assertEqual(summary["done"], 2)
         self.assertTrue(summary["stopped"])
         self.assertIn("a|github", saved[-1])
-        self.assertIn("b|github", saved[-1])
-        self.assertEqual(saved[-1]["c|github"]["status"], "pending")  # previous entry is kept
+        self.assertNotIn("b|github", saved[-1])
+        self.assertEqual(saved[-1]["c|github"]["status"], "scanned")
 
     def test_entries_for_removed_apps_are_dropped_and_pending_resolves(self):
         t = target("a")

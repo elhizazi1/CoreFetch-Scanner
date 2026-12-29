@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import urllib.request
 from dataclasses import dataclass
 from urllib.parse import urlparse
@@ -23,6 +24,7 @@ class Target:
     release_tag: str
     apk_url: str
     apk_size: int
+    expected_sha256: str = ""
 
     @property
     def key(self) -> str:
@@ -37,12 +39,13 @@ class Target:
 def host_allowed(url: str, hosts: tuple[str, ...] = DOWNLOAD_HOSTS) -> bool:
     try:
         parsed = urlparse(url)
+        port = parsed.port
     except ValueError:
         return False
     host = (parsed.hostname or "").lower()
     return (
         parsed.scheme == "https"
-        and parsed.port in (None, 443)
+        and port in (None, 443)
         and not parsed.username
         and any(host == h for h in hosts)
     )
@@ -69,6 +72,11 @@ def _text(value) -> str:
     return value.strip() if isinstance(value, str) else ""
 
 
+def _sha(value) -> str:
+    value = _text(value).lower()
+    return value if re.fullmatch(r"[a-f0-9]{64}", value) else ""
+
+
 def select_targets(catalog: dict) -> list[Target]:
     targets: dict[str, Target] = {}
     for app in catalog.get("apps", []):
@@ -93,6 +101,7 @@ def select_targets(catalog: dict) -> list[Target]:
             release_tag=_text(app.get("releaseTag")),
             apk_url=url,
             apk_size=size if isinstance(size, int) and size >= 0 else 0,
+            expected_sha256=_sha(apk.get("sha256")),
         )
         targets.setdefault(target.key, target)
     return sorted(targets.values(), key=lambda t: t.key)

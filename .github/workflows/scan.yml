@@ -1,19 +1,20 @@
 name: Scan catalog
 
-# No schedule on purpose. The scan starts when the CoreFetch catalog publishes a change
-# (it triggers this workflow), or manually from the Actions tab.
+# Poll the published catalog and retry unfinished reports. Manual runs share the same budget.
 on:
+  schedule:
+    - cron: "17 */4 * * *"
   workflow_dispatch:
     inputs:
       max_requests:
-        description: "VirusTotal requests allowed in this run (free key: 500 per day)"
+        description: "Maximum requests in this run (shared UTC daily cap: 450)"
         default: "450"
       limit:
         description: "Scan at most N apps (0 = all that need it)"
         default: "0"
       rescan_days:
         description: "Re-check results older than N days (0 = never)"
-        default: "30"
+        default: "0"
       upload:
         description: "Upload files VirusTotal has never seen (true or false)"
         default: "true"
@@ -70,13 +71,37 @@ jobs:
           ref: scanner-data
           path: data
 
+      - name: Reserve daily VirusTotal quota
+        id: quota
+        env:
+          REQUESTED: ${{ inputs.max_requests || '150' }}
+          RUN_KEY: ${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -eu
+          read -r budget day < <(python -m scanner.quota reserve --ledger data/quota.json --results data/results.json --requested "$REQUESTED" --run-id "$RUN_KEY")
+          (
+            cd data
+            git config user.name "corefetch-scanner[bot]"
+            git config user.email "corefetch-scanner@users.noreply.github.com"
+            git add quota.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Reserve daily scan quota"
+              git push origin HEAD:scanner-data
+            fi
+          )
+          echo "budget=$budget" >> "$GITHUB_OUTPUT"
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          echo "Reserved $budget requests for $day UTC"
+
       - name: Scan
+        if: steps.quota.outputs.budget != '0'
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
           CATALOG_URL: ${{ vars.CATALOG_URL }}
-          MAX_REQUESTS: ${{ inputs.max_requests || '450' }}
+          MAX_REQUESTS: ${{ steps.quota.outputs.budget }}
+          QUOTA_DAY: ${{ steps.quota.outputs.day }}
           LIMIT: ${{ inputs.limit || '0' }}
-          RESCAN_DAYS: ${{ inputs.rescan_days || '30' }}
+          RESCAN_DAYS: ${{ inputs.rescan_days || '0' }}
           UPLOAD: ${{ inputs.upload || 'true' }}
         run: |
           extra=""
@@ -84,21 +109,27 @@ jobs:
           python -m scanner run \
             --catalog "${CATALOG_URL:-https://corefetch.siwane.xyz/catalog.json}" \
             --results data/results.json \
-            --max-requests "$MAX_REQUESTS" --limit "$LIMIT" --rescan-days "$RESCAN_DAYS" $extra
+            --max-requests "$MAX_REQUESTS" --limit "$LIMIT" --rescan-days "$RESCAN_DAYS" \
+            --quota-day "$QUOTA_DAY" --usage-file "$RUNNER_TEMP/scanner-usage.json" $extra
 
-      - name: Save results
+      - name: Save results and settle quota
         if: always()
+        env:
+          RUN_KEY: ${{ github.run_id }}-${{ github.run_attempt }}
         run: |
+          set -eu
+          if [ -f data/quota.json ] && [ -f "$RUNNER_TEMP/scanner-usage.json" ]; then
+            python -m scanner.quota settle --ledger data/quota.json --usage "$RUNNER_TEMP/scanner-usage.json" --run-id "$RUN_KEY"
+          fi
           if [ ! -d data/.git ]; then echo "No data checkout, nothing to save"; exit 0; fi
           cd data
           git config user.name "corefetch-scanner[bot]"
           git config user.email "corefetch-scanner@users.noreply.github.com"
-          if [ -f results.json ]; then
-            git add results.json
-            if ! git diff --cached --quiet; then
-              git commit -m "Update scan results"
-              git push origin HEAD:scanner-data
-            fi
+          if [ -f results.json ]; then git add results.json; fi
+          if [ -f quota.json ]; then git add quota.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Update scan results and quota"
+            git push origin HEAD:scanner-data
           fi
 
       - name: Build the page

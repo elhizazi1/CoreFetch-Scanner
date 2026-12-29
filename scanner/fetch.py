@@ -9,7 +9,8 @@ from dataclasses import dataclass
 from urllib.parse import urlparse
 
 MAX_APK_BYTES = 600 * 1024 * 1024
-UPLOAD_LIMIT = 32 * 1024 * 1024  # VirusTotal's simple upload endpoint limit
+UPLOAD_LIMIT = 32 * 1024 * 1024  # VirusTotal simple upload threshold
+LARGE_UPLOAD_LIMIT = MAX_APK_BYTES  # below VirusTotal's 650 MB maximum
 REDIRECT_SUFFIXES = ("github.com", "githubusercontent.com", "gitlab.com")
 
 
@@ -20,7 +21,8 @@ class FetchError(Exception):
 def redirect_allowed(url: str) -> bool:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower()
-    return parsed.scheme == "https" and any(host == s or host.endswith("." + s) for s in REDIRECT_SUFFIXES)
+    return (parsed.scheme == "https" and parsed.port in (None, 443) and not parsed.username
+            and any(host == s or host.endswith("." + s) for s in REDIRECT_SUFFIXES))
 
 
 class _SafeRedirects(urllib.request.HTTPRedirectHandler):
@@ -34,7 +36,7 @@ class _SafeRedirects(urllib.request.HTTPRedirectHandler):
 class Downloaded:
     sha256: str
     size: int
-    path: str | None  # only set when the file is small enough to be uploaded
+    path: str | None  # set when the file is retained for upload
 
 
 def default_open(url: str, timeout: int = 60):
@@ -43,7 +45,7 @@ def default_open(url: str, timeout: int = 60):
     return opener.open(request, timeout=timeout)
 
 
-def download(url: str, open_url=default_open, max_bytes: int = MAX_APK_BYTES, keep_small: bool = True) -> Downloaded:
+def download(url: str, open_url=default_open, max_bytes: int = MAX_APK_BYTES, keep_small: bool = True, keep_limit: int = LARGE_UPLOAD_LIMIT) -> Downloaded:
     digest = hashlib.sha256()
     total = 0
     handle = None
@@ -53,7 +55,7 @@ def download(url: str, open_url=default_open, max_bytes: int = MAX_APK_BYTES, ke
             length = response.headers.get("Content-Length") if getattr(response, "headers", None) else None
             if length and length.isdigit() and int(length) > max_bytes:
                 raise FetchError("file is larger than the allowed maximum")
-            if keep_small and (not length or int(length) <= UPLOAD_LIMIT):
+            if keep_small and (not length or int(length) <= keep_limit):
                 fd, path = tempfile.mkstemp(suffix=".apk")
                 handle = os.fdopen(fd, "wb")
             while True:
@@ -65,7 +67,7 @@ def download(url: str, open_url=default_open, max_bytes: int = MAX_APK_BYTES, ke
                     raise FetchError("file is larger than the allowed maximum")
                 digest.update(chunk)
                 if handle is not None:
-                    if total > UPLOAD_LIMIT:
+                    if total > keep_limit:
                         handle.close()
                         os.unlink(path)
                         handle = None
