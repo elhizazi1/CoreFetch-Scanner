@@ -178,7 +178,7 @@
   {
    "apkSize": 97290323,
    "apkUrl": "https://github.com/Moirania/DevCodex/releases/download/v0.4.20/app-arm64-v8a-release.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.4.20|https://github.com/Moirania/DevCodex/releases/download/v0.4.20/app-arm64-v8a-release.apk|97290323",
    "name": "DevCodex",
@@ -192,7 +192,7 @@
   {
    "apkSize": 54902194,
    "apkUrl": "https://github.com/mhw77655-hue/Friday/releases/download/friday-v1.0.1178/app-release.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "friday-v1.0.1178|https://github.com/mhw77655-hue/Friday/releases/download/friday-v1.0.1178/app-release.apk|54902194",
    "name": "Friday",
@@ -335,29 +335,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/61697e428b8f45b38c097ac5412d0f451b0484738935af0f2faa0454b6f84082"
   },
   {
-   "apkSize": 8410274,
-   "apkUrl": "https://github.com/mattewbel/bluedotOFF/releases/download/2.0.2/bluedotOFF-2.0.2-release.apk",
-   "checkedAt": "2026-12-23T18:03:01Z",
-   "detections": [],
+   "analysisId": "OTE2MzI4ZmJlYTA5ZDgyMTM2YjZhM2RiZjExMDAwZWM6MTc5ODY1OTY4NQ==",
+   "apkSize": 8520674,
+   "apkUrl": "https://github.com/mattewbel/bluedotOFF/releases/download/2.0.3/bluedotOFF-2.0.3-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "2.0.2|https://github.com/mattewbel/bluedotOFF/releases/download/2.0.2/bluedotOFF-2.0.2-release.apk|8410274",
-   "level": "clean",
+   "fingerprint": "2.0.3|https://github.com/mattewbel/bluedotOFF/releases/download/2.0.3/bluedotOFF-2.0.3-release.apk|8520674",
    "name": "bluedotOFF",
    "package": "app.bluedotoff",
-   "releaseTag": "2.0.2",
+   "releaseTag": "2.0.3",
    "repository": "mattewbel/bluedotOFF",
-   "scannedAt": "2026-12-23T15:07:45Z",
-   "sha256": "0872f69d50d94c1fdbbbe1ce4b90a01fa32261d1f0f6840ace2d2da324aed4a3",
-   "status": "scanned",
-   "versionName": "2.0.2",
-   "vtUrl": "https://www.virustotal.com/gui/file/0872f69d50d94c1fdbbbe1ce4b90a01fa32261d1f0f6840ace2d2da324aed4a3"
+   "sha256": "8581bac0c366df87e8d825de15ec16cf5d9377f297feb8e787e1cec4ea3eb586",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "2.0.3",
+   "vtUrl": "https://www.virustotal.com/gui/file/8581bac0c366df87e8d825de15ec16cf5d9377f297feb8e787e1cec4ea3eb586"
   },
   {
    "apkSize": 12405458,
@@ -591,19 +583,27 @@
    "vtUrl": "https://www.virustotal.com/gui/file/f52c96c5ebf0e99a663bc7a9ca1ad0b8948699e04353accd061cc1e9e9d75bfe"
   },
   {
-   "analysisId": "YjY1OWY1MTIxOGI1MDlmYWY1ZjYxMGFlZTY1OGJlZmE6MTc5ODYzMjI0Mg==",
    "apkSize": 5052944,
    "apkUrl": "https://github.com/sunraku-dev7/handset-store/releases/download/v2.0.4/handset-store-v2.0.4.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 68,
+    "undetected": 68
+   },
    "fingerprint": "v2.0.4|https://github.com/sunraku-dev7/handset-store/releases/download/v2.0.4/handset-store-v2.0.4.apk|5052944",
+   "level": "clean",
    "name": "handset-store",
    "package": "app.handset.store",
    "releaseTag": "v2.0.4",
    "repository": "sunraku-dev7/handset-store",
+   "scannedAt": "2026-12-30T12:04:02Z",
    "sha256": "1554d020074831d3741f114224a6b10b7cbfb8b51db74ab2540c89c971c4a728",
-   "status": "pending",
-   "submittedAt": "2026-12-30T11:58:19Z",
+   "status": "scanned",
    "versionName": "2.0.4",
    "vtUrl": "https://www.virustotal.com/gui/file/1554d020074831d3741f114224a6b10b7cbfb8b51db74ab2540c89c971c4a728"
   },
@@ -810,7 +810,7 @@
   {
    "apkSize": 61328006,
    "apkUrl": "https://github.com/TheCoder30ec4/AI_Call_Assistant_Offline/releases/download/v1.1.0/AI-Call-Assistant-v1.1.0.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.1.0|https://github.com/TheCoder30ec4/AI_Call_Assistant_Offline/releases/download/v1.1.0/AI-Call-Assistant-v1.1.0.apk|61328006",
    "name": "AI Call Assistant (Offline)",
@@ -859,6 +859,23 @@
    "sha256": "894f472715740766773213837d01e59a2111cf543df07bb13216d99d9af395a3",
    "status": "too_large",
    "versionName": "0.6.0"
+  },
+  {
+   "analysisId": "ZTU2ZGM0ZjdkMzUzZjc3MzlmNTYxMWU1ZmQyNjc5YTI6MTc5ODY1OTcxNw==",
+   "apkSize": 16355607,
+   "apkUrl": "https://github.com/emsshere/Mireu/releases/download/1.0.0/Mireu.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "1.0.0|https://github.com/emsshere/Mireu/releases/download/1.0.0/Mireu.apk|16355607",
+   "name": "Mireu",
+   "package": "app.presence",
+   "releaseTag": "1.0.0",
+   "repository": "emsshere/Mireu",
+   "sha256": "fb59e0e819e08fc885a32ac60d69908ff254c3e3ed1d339bf217a1921c40bf9d",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.0.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/fb59e0e819e08fc885a32ac60d69908ff254c3e3ed1d339bf217a1921c40bf9d"
   },
   {
    "apkSize": 9817697,
@@ -1111,6 +1128,23 @@
    "vtUrl": "https://www.virustotal.com/gui/file/14af4ae194b182d7b4c7811f237268809a11913d0e6ff1e4db1bae957169f0a1"
   },
   {
+   "analysisId": "MDRiMGQ5MWRhODBiYzkxOGIwNWMxN2JmZjVhMWE4OTg6MTc5ODY1OTc0Ng==",
+   "apkSize": 107266,
+   "apkUrl": "https://github.com/weiguang2345/TimeGuard/releases/download/v2.0.0/TimeGuard-v2.0.0.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v2.0.0|https://github.com/weiguang2345/TimeGuard/releases/download/v2.0.0/TimeGuard-v2.0.0.apk|107266",
+   "name": "TimeGuard v2.0.0",
+   "package": "app.timeguard.android",
+   "releaseTag": "v2.0.0",
+   "repository": "weiguang2345/TimeGuard",
+   "sha256": "a16a422d7f79e6a45fec7697936955454470847239aaac5cfc899d1c70339bc2",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "2.0.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/a16a422d7f79e6a45fec7697936955454470847239aaac5cfc899d1c70339bc2"
+  },
+  {
    "apkSize": 7541625,
    "apkUrl": "https://github.com/mathisadv-cpu/vigie/releases/download/v1.0/Vigie.apk",
    "checkedAt": "2026-12-30T01:23:17Z",
@@ -1161,29 +1195,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/58599f4f372851e092ce39d094c6c04a923a1930ce1dfb8745ba2335d3a27da0"
   },
   {
-   "apkSize": 16044645,
-   "apkUrl": "https://github.com/Breezecaresses/AstralParty-XingShu-Android/releases/download/v0.3.2/XingShu_Android_0.3.2.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "analysisId": "YjA5OTNkNWVkZGIzNTQ3ZDFkNTEyODUyMGZiMGM2Zjg6MTc5ODY1OTc4MA==",
+   "apkSize": 16331436,
+   "apkUrl": "https://github.com/Breezecaresses/AstralParty-XingShu-Android/releases/download/v0.4.0/XingShu_Android_0.4.0.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v0.3.2|https://github.com/Breezecaresses/AstralParty-XingShu-Android/releases/download/v0.3.2/XingShu_Android_0.3.2.apk|16044645",
-   "level": "clean",
+   "fingerprint": "v0.4.0|https://github.com/Breezecaresses/AstralParty-XingShu-Android/releases/download/v0.4.0/XingShu_Android_0.4.0.apk|16331436",
    "name": "AstralParty-XingShu-Android",
    "package": "app.xingshu.installer",
-   "releaseTag": "v0.3.2",
+   "releaseTag": "v0.4.0",
    "repository": "Breezecaresses/AstralParty-XingShu-Android",
-   "scannedAt": "2026-12-29T17:07:15Z",
-   "sha256": "69267fa2120286430eba5a16f03ef70ae2b15dc3c64bc7c27e29bba223854223",
-   "status": "scanned",
-   "versionName": "0.3.2",
-   "vtUrl": "https://www.virustotal.com/gui/file/69267fa2120286430eba5a16f03ef70ae2b15dc3c64bc7c27e29bba223854223"
+   "sha256": "3b6da1135fa3723fbc48708491e48e0e2bc33bc62adca438590b1d7c78f5e589",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.4.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/3b6da1135fa3723fbc48708491e48e0e2bc33bc62adca438590b1d7c78f5e589"
   },
   {
    "apkSize": 8459914,
@@ -1288,7 +1314,7 @@
   {
    "apkSize": 71108498,
    "apkUrl": "https://github.com/maicongoe/AA-Cluster/releases/download/v0.10.1/AA-Cluster-0.10.1-about.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.10.1|https://github.com/maicongoe/AA-Cluster/releases/download/v0.10.1/AA-Cluster-0.10.1-about.apk|71108498",
    "name": "AA-Cluster",
@@ -1575,29 +1601,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/4dab39828ba91b4a11c3f81d369f2b11a8ade0df12336c932118b4a03a4321cc"
   },
   {
-   "apkSize": 27085825,
-   "apkUrl": "https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.12.171/abyss-tools-v0.12.171.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "analysisId": "NmUyMzdhOWQxNGQ5NjBjNjI2MzhkZTMxMWQ2YTY1MDE6MTc5ODY1OTgxMg==",
+   "apkSize": 27102213,
+   "apkUrl": "https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.12.178/abyss-tools-v0.12.178.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v0.12.171|https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.12.171/abyss-tools-v0.12.171.apk|27085825",
-   "level": "clean",
+   "fingerprint": "v0.12.178|https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.12.178/abyss-tools-v0.12.178.apk|27102213",
    "name": "深渊工具 · Abyss Tools",
    "package": "com.abyss.tools",
-   "releaseTag": "v0.12.171",
+   "releaseTag": "v0.12.178",
    "repository": "abyss-tool/Abyss-Tools",
-   "scannedAt": "2026-12-29T17:08:18Z",
-   "sha256": "25f864ba53a72cc0dcf25b62b306a87bbe7d91aeade66ffc04c7c1d54934c4e5",
-   "status": "scanned",
-   "versionName": "0.12.171",
-   "vtUrl": "https://www.virustotal.com/gui/file/25f864ba53a72cc0dcf25b62b306a87bbe7d91aeade66ffc04c7c1d54934c4e5"
+   "sha256": "9049c021a06dc8574119d9ab09378c0d9928a048e602bfa0a8f3518afd209a41",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.12.178",
+   "vtUrl": "https://www.virustotal.com/gui/file/9049c021a06dc8574119d9ab09378c0d9928a048e602bfa0a8f3518afd209a41"
   },
   {
    "apkSize": 2198489,
@@ -1888,7 +1906,7 @@
   {
    "apkSize": 186630406,
    "apkUrl": "https://github.com/afzlwtu-2/covey/releases/download/v0.1.4/covey-android-universal.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.1.4|https://github.com/afzlwtu-2/covey/releases/download/v0.1.4/covey-android-universal.apk|186630406",
    "name": "Covey",
@@ -2280,7 +2298,7 @@
   {
    "apkSize": 88745704,
    "apkUrl": "https://github.com/AlbatrozX/Morphe-Extended-Duo/releases/download/duo-v2.3.0/Morphe-Extended-Duo-2.3.0.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "duo-v2.3.0|https://github.com/AlbatrozX/Morphe-Extended-Duo/releases/download/duo-v2.3.0/Morphe-Extended-Duo-2.3.0.apk|88745704",
    "name": "Français",
@@ -2392,18 +2410,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/a9d84a1a90fb3e33341b3abae7c176fee0ca878bc1250f8d7ec2cbb173e7fb0a"
   },
   {
-   "apkSize": 63375830,
-   "apkUrl": "https://github.com/ALKYH/AIDE/releases/download/v3.4.1/AIDE-v3.4.1-release.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "apkSize": 175975371,
+   "apkUrl": "https://github.com/ALKYH/AIDE/releases/download/v3.5.4/AIDE-v3.5.4-full.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "VirusTotal request failed",
-   "fingerprint": "v3.4.1|https://github.com/ALKYH/AIDE/releases/download/v3.4.1/AIDE-v3.4.1-release.apk|63375830",
+   "fingerprint": "v3.5.4|https://github.com/ALKYH/AIDE/releases/download/v3.5.4/AIDE-v3.5.4-full.apk|175975371",
    "name": "AIDE",
    "package": "com.alky.aide",
-   "releaseTag": "v3.4.1",
+   "releaseTag": "v3.5.4",
    "repository": "ALKYH/AIDE",
    "status": "error",
-   "versionName": "3.4.1"
+   "versionName": "3.5.4"
   },
   {
    "apkSize": 2021058,
@@ -2658,7 +2676,7 @@
   {
    "apkSize": 349179443,
    "apkUrl": "https://github.com/Ultra-Guru/Aroxagent/releases/download/v1.5.134/ApexAgent-v1.5.134-release-arm64-f537f87b.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.5.134|https://github.com/Ultra-Guru/Aroxagent/releases/download/v1.5.134/ApexAgent-v1.5.134-release-arm64-f537f87b.apk|349179443",
    "name": "Aroxagent",
@@ -2822,7 +2840,7 @@
   {
    "apkSize": 2905481,
    "apkUrl": "https://github.com/SEAL300/appsync/releases/download/v3.0.1/AppSync-v3.0.1-github.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v3.0.1|https://github.com/SEAL300/appsync/releases/download/v3.0.1/AppSync-v3.0.1-github.apk|2905481",
@@ -2986,7 +3004,7 @@
   {
    "apkSize": 12450619,
    "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.3/AuraOS-Tweaks-v4.3-arm64-v8a-armeabi-v7a.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v4.3|https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.3/AuraOS-Tweaks-v4.3-arm64-v8a-armeabi-v7a.apk|12450619",
@@ -3446,7 +3464,7 @@
   {
    "apkSize": 114363593,
    "apkUrl": "https://github.com/Zaineedyou/Bellatrix/releases/download/v3.4.32/Bellatrix-3.4.32-6d56949.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v3.4.32|https://github.com/Zaineedyou/Bellatrix/releases/download/v3.4.32/Bellatrix-3.4.32-6d56949.apk|114363593",
    "name": "Bellatrix",
@@ -3594,59 +3612,51 @@
    "vtUrl": "https://www.virustotal.com/gui/file/1ba107943d85a9d56ff8cdec7a1cbb24bbfda0c7fa21c1fd8172ac64d3a998c1"
   },
   {
-   "apkSize": 6130586,
-   "apkUrl": "https://github.com/BruhMeh/pocket-bolts/releases/download/v0.9.11/PocketBolts-0.9.11.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkSize": 6406814,
+   "apkUrl": "https://github.com/BruhMeh/pocket-bolts/releases/download/v0.9.12/PocketBolts-0.9.12.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "detections": [],
    "distribution": "github",
    "engines": {
     "harmless": 0,
     "malicious": 0,
     "suspicious": 0,
-    "total": 54,
-    "undetected": 54
+    "total": 65,
+    "undetected": 65
    },
-   "fingerprint": "v0.9.11|https://github.com/BruhMeh/pocket-bolts/releases/download/v0.9.11/PocketBolts-0.9.11.apk|6130586",
+   "fingerprint": "v0.9.12|https://github.com/BruhMeh/pocket-bolts/releases/download/v0.9.12/PocketBolts-0.9.12.apk|6406814",
    "level": "clean",
    "name": "pocket-bolts",
    "package": "com.brumeh.pocketbolts",
-   "releaseTag": "v0.9.11",
+   "releaseTag": "v0.9.12",
    "repository": "BruhMeh/pocket-bolts",
-   "scannedAt": "2026-12-26T10:21:48Z",
-   "sha256": "3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74",
+   "scannedAt": "2026-12-30T10:44:00Z",
+   "sha256": "92cea380b9cfcf32bed1fd83355a832b8d6198cfa46e4682206220c58afdaac8",
    "status": "scanned",
-   "versionName": "0.9.11",
-   "vtUrl": "https://www.virustotal.com/gui/file/3303e62bc812ccd9ae5f00d4ee4af49f34e9125580080c69ee4933cfdc216d74"
+   "versionName": "0.9.12",
+   "vtUrl": "https://www.virustotal.com/gui/file/92cea380b9cfcf32bed1fd83355a832b8d6198cfa46e4682206220c58afdaac8"
   },
   {
-   "apkSize": 4126477,
-   "apkUrl": "https://github.com/BruhMeh/pocket-hinge/releases/download/v0.9.9/PocketHinge-0.9.9-release.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "analysisId": "NjM1ZTNiNmNmODUxMmQxNWIzNTU1YWU3NWMxMzlkNzk6MTc5ODY1OTg4Ng==",
+   "apkSize": 4278581,
+   "apkUrl": "https://github.com/BruhMeh/pocket-hinge/releases/download/v0.9.10/PocketHinge-0.9.10-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v0.9.9|https://github.com/BruhMeh/pocket-hinge/releases/download/v0.9.9/PocketHinge-0.9.9-release.apk|4126477",
-   "level": "clean",
+   "fingerprint": "v0.9.10|https://github.com/BruhMeh/pocket-hinge/releases/download/v0.9.10/PocketHinge-0.9.10-release.apk|4278581",
    "name": "Pocket Hinge",
    "package": "com.brumeh.pockethinge",
-   "releaseTag": "v0.9.9",
+   "releaseTag": "v0.9.10",
    "repository": "BruhMeh/pocket-hinge",
-   "scannedAt": "2026-12-29T17:12:38Z",
-   "sha256": "0d4147ed74c5354a6a498d85aacfb395d20603d455ba87f17a4c95d260694f16",
-   "status": "scanned",
-   "versionName": "0.9.9",
-   "vtUrl": "https://www.virustotal.com/gui/file/0d4147ed74c5354a6a498d85aacfb395d20603d455ba87f17a4c95d260694f16"
+   "sha256": "c46d26bf290378620f1628ac363b77646f9bfe1b81f60bd333b3869ec8b0f161",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.9.10",
+   "vtUrl": "https://www.virustotal.com/gui/file/c46d26bf290378620f1628ac363b77646f9bfe1b81f60bd333b3869ec8b0f161"
   },
   {
-   "apkSize": 4048130,
-   "apkUrl": "https://github.com/BruhMeh/pocket-nuts/releases/download/v0.9.14/PocketNuts-0.9.14-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkSize": 4123714,
+   "apkUrl": "https://github.com/BruhMeh/pocket-nuts/releases/download/v0.9.15/PocketNuts-0.9.15-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "detections": [],
    "distribution": "github",
    "engines": {
@@ -3656,17 +3666,17 @@
     "total": 68,
     "undetected": 68
    },
-   "fingerprint": "v0.9.14|https://github.com/BruhMeh/pocket-nuts/releases/download/v0.9.14/PocketNuts-0.9.14-release.apk|4048130",
+   "fingerprint": "v0.9.15|https://github.com/BruhMeh/pocket-nuts/releases/download/v0.9.15/PocketNuts-0.9.15-release.apk|4123714",
    "level": "clean",
    "name": "pocket-nuts",
    "package": "com.brumeh.pocketnuts",
-   "releaseTag": "v0.9.14",
+   "releaseTag": "v0.9.15",
    "repository": "BruhMeh/pocket-nuts",
-   "scannedAt": "2026-12-25T10:15:01Z",
-   "sha256": "eb6594cb03d97d785c96dc8fc9745f5e2cbe54516e45b6eaa346a63ca2838cba",
+   "scannedAt": "2026-12-30T10:44:31Z",
+   "sha256": "a6685f979b50f92b19de9515e3a63e1a9139cef3ea1afaf4965da341c53692cd",
    "status": "scanned",
-   "versionName": "0.9.14",
-   "vtUrl": "https://www.virustotal.com/gui/file/eb6594cb03d97d785c96dc8fc9745f5e2cbe54516e45b6eaa346a63ca2838cba"
+   "versionName": "0.9.15",
+   "vtUrl": "https://www.virustotal.com/gui/file/a6685f979b50f92b19de9515e3a63e1a9139cef3ea1afaf4965da341c53692cd"
   },
   {
    "apkSize": 5275092,
@@ -4066,19 +4076,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/3885274d79794844dd4dea9ad30e1555f0929a7b88247356225417cdc03488e5"
   },
   {
-   "apkSize": 335931673,
-   "apkUrl": "https://github.com/Chasmet/CHK-Agent-Browser/releases/download/v1.0.844/CHK-Agent-Browser-1.0.844.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "apkSize": 335982349,
+   "apkUrl": "https://github.com/Chasmet/CHK-Agent-Browser/releases/download/v1.0.857/CHK-Agent-Browser-1.0.857.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: URLError",
-   "fingerprint": "v1.0.844|https://github.com/Chasmet/CHK-Agent-Browser/releases/download/v1.0.844/CHK-Agent-Browser-1.0.844.apk|335931673",
+   "error": "VirusTotal request failed",
+   "fingerprint": "v1.0.857|https://github.com/Chasmet/CHK-Agent-Browser/releases/download/v1.0.857/CHK-Agent-Browser-1.0.857.apk|335982349",
    "name": "CHK Agent Browser",
    "package": "com.chk.agentbrowser",
-   "releaseTag": "v1.0.844",
+   "releaseTag": "v1.0.857",
    "repository": "Chasmet/CHK-Agent-Browser",
-   "sha256": "ae2c4b63b6a34b0d798deddf7ab6bfb63ba9c5d0799042e47600ba135d4c25d1",
    "status": "error",
-   "versionName": "1.0.844"
+   "versionName": "1.0.857"
   },
   {
    "apkSize": 7805206,
@@ -4543,7 +4552,7 @@
   {
    "apkSize": 57658847,
    "apkUrl": "https://github.com/pkunajak/DebloatMyPhone/releases/download/v1.0.0/DebloatMyPhone.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.0.0|https://github.com/pkunajak/DebloatMyPhone/releases/download/v1.0.0/DebloatMyPhone.apk|57658847",
@@ -4881,7 +4890,7 @@
   {
    "apkSize": 57592422,
    "apkUrl": "https://github.com/ybblab/Droidance/releases/download/v0.6.1/droidance-0.6.1.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.6.1|https://github.com/ybblab/Droidance/releases/download/v0.6.1/droidance-0.6.1.apk|57592422",
    "name": "Droidance",
@@ -4895,7 +4904,7 @@
   {
    "apkSize": 42528055,
    "apkUrl": "https://github.com/zephyr7030/DroidBridge/releases/download/apk-v0.9.9/droidbridge-0.9.9-arm64-v8a.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "apk-v0.9.9|https://github.com/zephyr7030/DroidBridge/releases/download/apk-v0.9.9/droidbridge-0.9.9-arm64-v8a.apk|42528055",
    "name": "DroidBridge",
@@ -5016,7 +5025,7 @@
   {
    "apkSize": 133983477,
    "apkUrl": "https://github.com/WSK-build/DSHBox/releases/download/v1.6.3/dshbox-v1.6.3-gecko-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.6.3|https://github.com/WSK-build/DSHBox/releases/download/v1.6.3/dshbox-v1.6.3-gecko-release.apk|133983477",
    "name": "DSHBox",
@@ -5045,7 +5054,7 @@
   {
    "apkSize": 34068776,
    "apkUrl": "https://github.com/Tongyu3/Tdsh-DSH-Mobile-Android-NO-ROOT/releases/download/v0.4.10.6-r5.6/Tdsh-0.4.10.6-r5.6.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.4.10.6-r5.6|https://github.com/Tongyu3/Tdsh-DSH-Mobile-Android-NO-ROOT/releases/download/v0.4.10.6-r5.6/Tdsh-0.4.10.6-r5.6.apk|34068776",
    "name": "DeepSeek Harness for Android",
@@ -5272,18 +5281,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/d9d91359400afa0b940561dc56bff5564dcac97f4da6d1f98f82f963857d3eba"
   },
   {
-   "apkSize": 166199733,
-   "apkUrl": "https://github.com/TheEggmanEmpire/Backstage/releases/download/v1.5.0/backstage-play-agent-1.5.0-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkSize": 166200173,
+   "apkUrl": "https://github.com/TheEggmanEmpire/Backstage/releases/download/v1.6.0/backstage-play-agent-1.6.0-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "fingerprint": "v1.5.0|https://github.com/TheEggmanEmpire/Backstage/releases/download/v1.5.0/backstage-play-agent-1.5.0-release.apk|166199733",
+   "error": "VirusTotal request failed",
+   "fingerprint": "v1.6.0|https://github.com/TheEggmanEmpire/Backstage/releases/download/v1.6.0/backstage-play-agent-1.6.0-release.apk|166200173",
    "name": "Backstage",
    "package": "com.eggman.backstage.agent",
-   "releaseTag": "v1.5.0",
+   "releaseTag": "v1.6.0",
    "repository": "TheEggmanEmpire/Backstage",
-   "sha256": "544d07f99717014abb0d576af3066ffefbfb54cfe5c88dd06d9c5ba6a3085e36",
-   "status": "too_large",
-   "versionName": "1.5.0"
+   "status": "error",
+   "versionName": "1.6.0"
   },
   {
    "apkSize": 23331906,
@@ -5386,29 +5395,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/8b828af335511fc59dcfb6bd12e36cdab789ca8d432929c63543fc1591189ab6"
   },
   {
-   "apkSize": 1545183,
-   "apkUrl": "https://github.com/wized2/Fern/releases/download/v1.18.3/Fern-release.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
-   "detections": [],
+   "analysisId": "M2NkZjU0OGFiNGY1NDg0ZDYwOWU5ZmYxOWYxZWNkNGY6MTc5ODY1OTk5NA==",
+   "apkSize": 1574071,
+   "apkUrl": "https://github.com/wized2/Fern/releases/download/v1.18.4/Fern-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 61,
-    "undetected": 61
-   },
-   "fingerprint": "v1.18.3|https://github.com/wized2/Fern/releases/download/v1.18.3/Fern-release.apk|1545183",
-   "level": "clean",
+   "fingerprint": "v1.18.4|https://github.com/wized2/Fern/releases/download/v1.18.4/Fern-release.apk|1574071",
    "name": "Fern — system monitor",
    "package": "com.endroid.fern",
-   "releaseTag": "v1.18.3",
+   "releaseTag": "v1.18.4",
    "repository": "wized2/Fern",
-   "scannedAt": "2026-12-24T15:14:05Z",
-   "sha256": "501f802ed2a9fbda398ee3f25ed43f9dd1e133865c338d1dc635b6bc0bd735a8",
-   "status": "scanned",
-   "versionName": "1.18.3",
-   "vtUrl": "https://www.virustotal.com/gui/file/501f802ed2a9fbda398ee3f25ed43f9dd1e133865c338d1dc635b6bc0bd735a8"
+   "sha256": "6f69521a02c8297c14d4892daba7b58cab0ee659a045824cfbc0db2f120353ea",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.18.4",
+   "vtUrl": "https://www.virustotal.com/gui/file/6f69521a02c8297c14d4892daba7b58cab0ee659a045824cfbc0db2f120353ea"
   },
   {
    "apkSize": 1257782,
@@ -5486,29 +5487,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/009ecf6de39d47bc586a423e8df490e21f4da06605c742f8db362f5dbfa95959"
   },
   {
+   "analysisId": "ZWNlNjYxYWNjNmEyMDAyNWQ1MDU5NjcxYzNjZDg4YTk6MTc5ODY2MDAyOA==",
    "apkSize": 19962766,
-   "apkUrl": "https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.29-1808/EYU-FileManager-v2026.12.29-1808.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "apkUrl": "https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.30-1800/EYU-FileManager-v2026.12.30-1800.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 68,
-    "undetected": 68
-   },
-   "fingerprint": "v2026.12.29-1808|https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.29-1808/EYU-FileManager-v2026.12.29-1808.apk|19962766",
-   "level": "clean",
+   "fingerprint": "v2026.12.30-1800|https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.30-1800/EYU-FileManager-v2026.12.30-1800.apk|19962766",
    "name": "EYU文件管理器",
    "package": "com.ertyu",
-   "releaseTag": "v2026.12.29-1808",
+   "releaseTag": "v2026.12.30-1800",
    "repository": "y3881811-oss/ertyu",
-   "scannedAt": "2026-12-29T17:18:54Z",
-   "sha256": "8444bfa4e610db454ba66effe420a1a013c31682a11ab249c1c9b173d9e0d0d0",
-   "status": "scanned",
-   "versionName": "2026.12.29.1808",
-   "vtUrl": "https://www.virustotal.com/gui/file/8444bfa4e610db454ba66effe420a1a013c31682a11ab249c1c9b173d9e0d0d0"
+   "sha256": "a5ab18fa26528be8a00d8a1783b9e67612d163973dabe2927b4a416e1e1d9be3",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "2026.12.30.1800",
+   "vtUrl": "https://www.virustotal.com/gui/file/a5ab18fa26528be8a00d8a1783b9e67612d163973dabe2927b4a416e1e1d9be3"
   },
   {
    "apkSize": 5053400,
@@ -5534,6 +5527,20 @@
    "status": "scanned",
    "versionName": "1.5.1",
    "vtUrl": "https://www.virustotal.com/gui/file/591b02c85267959470d8afbbd8a1ec3d7587bb2f8b215286c6f1108c4d4a0bb7"
+  },
+  {
+   "apkSize": 52281950,
+   "apkUrl": "https://github.com/arif19-lab/Kora/releases/download/v0.0.1/Kora-0.0.1-arm64-v8a-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "error": "VirusTotal request failed",
+   "fingerprint": "v0.0.1|https://github.com/arif19-lab/Kora/releases/download/v0.0.1/Kora-0.0.1-arm64-v8a-release.apk|52281950",
+   "name": "Kora",
+   "package": "com.example.kora",
+   "releaseTag": "v0.0.1",
+   "repository": "arif19-lab/Kora",
+   "status": "error",
+   "versionName": "0.0.1"
   },
   {
    "apkSize": 52558893,
@@ -5577,7 +5584,7 @@
   {
    "apkSize": 41648654,
    "apkUrl": "https://github.com/Subtle-profound/ExtractKit/releases/download/v9.770/ExtractKit-9.770.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v9.770|https://github.com/Subtle-profound/ExtractKit/releases/download/v9.770/ExtractKit-9.770.apk|41648654",
    "name": "ExtractKit",
@@ -5743,18 +5750,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/580ddcbd2ab2a03e465a5cfa9c8134bf64f327645a81fe15836625ec66ab6503"
   },
   {
-   "apkSize": 70485752,
-   "apkUrl": "https://github.com/abdulw2840/filex/releases/download/v0.1.248/filex-v0.1.248.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "apkSize": 70485824,
+   "apkUrl": "https://github.com/abdulw2840/filex/releases/download/v0.1.250/filex-v0.1.250.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: URLError",
-   "fingerprint": "v0.1.248|https://github.com/abdulw2840/filex/releases/download/v0.1.248/filex-v0.1.248.apk|70485752",
+   "error": "VirusTotal request failed",
+   "fingerprint": "v0.1.250|https://github.com/abdulw2840/filex/releases/download/v0.1.250/filex-v0.1.250.apk|70485824",
    "name": "filex",
    "package": "com.filex.app",
-   "releaseTag": "v0.1.248",
+   "releaseTag": "v0.1.250",
    "repository": "abdulw2840/filex",
    "status": "error",
-   "versionName": "0.1.248"
+   "versionName": "0.1.250"
   },
   {
    "apkSize": 62158039,
@@ -6729,18 +6736,29 @@
    "vtUrl": "https://www.virustotal.com/gui/file/74ac0383d3327415c9088f30379bb81206d1fc1d6a6ff00b3752df927661169e"
   },
   {
-   "apkSize": 3075018,
-   "apkUrl": "https://github.com/Rohith-E-S/HyperGesture/releases/download/v2.3.0/hypergesture.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "apkSize": 3076890,
+   "apkUrl": "https://github.com/Rohith-E-S/HyperGesture/releases/download/v2.3.2/hypergesture.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
-   "error": "download failed: URLError",
-   "fingerprint": "v2.3.0|https://github.com/Rohith-E-S/HyperGesture/releases/download/v2.3.0/hypergesture.apk|3075018",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 68,
+    "undetected": 68
+   },
+   "fingerprint": "v2.3.2|https://github.com/Rohith-E-S/HyperGesture/releases/download/v2.3.2/hypergesture.apk|3076890",
+   "level": "clean",
    "name": "HyperGesture",
    "package": "com.h3nc4.hypergesture",
-   "releaseTag": "v2.3.0",
+   "releaseTag": "v2.3.2",
    "repository": "Rohith-E-S/HyperGesture",
-   "status": "error",
-   "versionName": "2.3.0"
+   "scannedAt": "2026-12-30T13:41:02Z",
+   "sha256": "b9e02e1dd2c2201fba8ff10be706a3f2d797c3bdda38ad4befbfe1724a3ef03a",
+   "status": "scanned",
+   "versionName": "2.3.2",
+   "vtUrl": "https://www.virustotal.com/gui/file/b9e02e1dd2c2201fba8ff10be706a3f2d797c3bdda38ad4befbfe1724a3ef03a"
   },
   {
    "apkSize": 11586009,
@@ -7098,6 +7116,23 @@
    "versionName": "v8.1.5"
   },
   {
+   "analysisId": "ZjMzYTZjYzlkMDU5ZTQzNWI4NmQ5YjU3ODNhZmQzZDk6MTc5ODY2MDEzNA==",
+   "apkSize": 1761978,
+   "apkUrl": "https://github.com/Tebio/hw-android42-risk-ad-killer/releases/download/v0.1.0/hw-android42-risk-ad-killer-0.1.0-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v0.1.0|https://github.com/Tebio/hw-android42-risk-ad-killer/releases/download/v0.1.0/hw-android42-risk-ad-killer-0.1.0-release.apk|1761978",
+   "name": "风险广告终结者 · hw-android42-risk-ad-killer",
+   "package": "com.hwadguard",
+   "releaseTag": "v0.1.0",
+   "repository": "Tebio/hw-android42-risk-ad-killer",
+   "sha256": "a3d1861c4951c5897b576b154155067069c22d31a539cfdad7ceeee3c0adc71b",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.1.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/a3d1861c4951c5897b576b154155067069c22d31a539cfdad7ceeee3c0adc71b"
+  },
+  {
    "apkSize": 7145609,
    "apkUrl": "https://github.com/VaibhLabs/HyperCapsule/releases/download/v1.0.0-hotfix.1/HyperCapsule-v1.00-Production.apk",
    "checkedAt": "2026-12-23T15:07:27Z",
@@ -7137,9 +7172,26 @@
    "versionName": "2.2.0"
   },
   {
+   "analysisId": "NTAxMmU2MTYyZWM5ODVlNTRiZWJmMGE3YjQ1ZjNmYTg6MTc5ODY2MDE2NQ==",
+   "apkSize": 3009438,
+   "apkUrl": "https://github.com/Felix-Jung/FcmGuard/releases/download/v1.0.0/FcmGuard-v1.0.0-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v1.0.0|https://github.com/Felix-Jung/FcmGuard/releases/download/v1.0.0/FcmGuard-v1.0.0-release.apk|3009438",
+   "name": "FCM 守护 (FcmGuard)",
+   "package": "com.hyperos.fcmguard",
+   "releaseTag": "v1.0.0",
+   "repository": "Felix-Jung/FcmGuard",
+   "sha256": "a439f0ae1ac3dfe459405dffc1f7a32b3bd0c510a8b6b06efd88aa7fa366e387",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.0.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/a439f0ae1ac3dfe459405dffc1f7a32b3bd0c510a8b6b06efd88aa7fa366e387"
+  },
+  {
    "apkSize": 7690797,
    "apkUrl": "https://github.com/dzul019/Termon-Source/releases/download/v1.0.0-b1/Termon-v1.0.0-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.0.0-b1|https://github.com/dzul019/Termon-Source/releases/download/v1.0.0-b1/Termon-v1.0.0-release.apk|7690797",
@@ -7844,16 +7896,27 @@
   {
    "apkSize": 58115461,
    "apkUrl": "https://github.com/kilolonion/agent-vscreen/releases/download/v2.1.0/agent-vscreen-2.1.0.apk",
-   "checkedAt": "2026-12-24T07:14:41Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 67,
+    "undetected": 67
+   },
    "fingerprint": "v2.1.0|https://github.com/kilolonion/agent-vscreen/releases/download/v2.1.0/agent-vscreen-2.1.0.apk|58115461",
+   "level": "clean",
    "name": "Agent-VScreen",
    "package": "com.kilon.agentvscreen",
    "releaseTag": "v2.1.0",
    "repository": "kilolonion/agent-vscreen",
+   "scannedAt": "2026-12-25T16:48:20Z",
    "sha256": "d63b8b4d4568e914d9640790693655fcae7f5a7505ea7069dfcbb955de245970",
-   "status": "too_large",
-   "versionName": "2.1.0"
+   "status": "scanned",
+   "versionName": "2.1.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/d63b8b4d4568e914d9640790693655fcae7f5a7505ea7069dfcbb955de245970"
   },
   {
    "apkSize": 2261409,
@@ -7908,7 +7971,7 @@
   {
    "apkSize": 5499032,
    "apkUrl": "https://github.com/arpanjot-coding/AVault/releases/download/v2.1.0/AVault-v2.1.0.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.1.0|https://github.com/arpanjot-coding/AVault/releases/download/v2.1.0/AVault-v2.1.0.apk|5499032",
@@ -7918,6 +7981,23 @@
    "repository": "arpanjot-coding/AVault",
    "status": "error",
    "versionName": "2.1.0"
+  },
+  {
+   "analysisId": "MTM3OWJhOGQwZmNmM2IwODBhYWNkMDFmYjM2YzA5YjY6MTc5ODY2MDE5Ng==",
+   "apkSize": 3684442,
+   "apkUrl": "https://github.com/kizaki-R/Dejima/releases/download/v0.4.8/Dejima-0.4.8.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v0.4.8|https://github.com/kizaki-R/Dejima/releases/download/v0.4.8/Dejima-0.4.8.apk|3684442",
+   "name": "Dejima（出島）",
+   "package": "com.kizakiworks.dejima",
+   "releaseTag": "v0.4.8",
+   "repository": "kizaki-R/Dejima",
+   "sha256": "37c4a14cc082baf8c6bbcd5cecad49de452536e4b750c6b661e3cd0676d6a59c",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.4.8",
+   "vtUrl": "https://www.virustotal.com/gui/file/37c4a14cc082baf8c6bbcd5cecad49de452536e4b750c6b661e3cd0676d6a59c"
   },
   {
    "apkSize": 147232,
@@ -7997,7 +8077,7 @@
   {
    "apkSize": 81638645,
    "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-dolphy-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.0.57|https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-dolphy-release.apk|81638645",
@@ -8011,7 +8091,7 @@
   {
    "apkSize": 22204263,
    "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-manager-arm64-v8a-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.0.57|https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.57/omnishizuku-v2.0.57-manager-arm64-v8a-release.apk|22204263",
@@ -8523,18 +8603,46 @@
    "vtUrl": "https://www.virustotal.com/gui/file/ceb936333b92fbeb4c9cdc98a5806e56e6652a534685ef7250ae1c5cc8a08357"
   },
   {
+   "analysisId": "NmIyYmIxYTAwMDBlY2RjY2JjN2M3MWJkMmE4ZTgxMDc6MTc5ODY2MDIyOQ==",
+   "apkSize": 11651086,
+   "apkUrl": "https://github.com/lioez/cliprelay/releases/download/v0.3.0/ClipRelay-android-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v0.3.0|https://github.com/lioez/cliprelay/releases/download/v0.3.0/ClipRelay-android-release.apk|11651086",
+   "name": "ClipRelay",
+   "package": "com.loez.cliprelay",
+   "releaseTag": "v0.3.0",
+   "repository": "lioez/cliprelay",
+   "sha256": "f6dd0d7d5f3bb9651c7bd7406aabb94a9fa01c8c19aa816cdb938da19bde14c7",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.3.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/f6dd0d7d5f3bb9651c7bd7406aabb94a9fa01c8c19aa816cdb938da19bde14c7"
+  },
+  {
    "apkSize": 210973659,
    "apkUrl": "https://github.com/redlife098/Loomis-vr/releases/download/v1.0/Loomis-1.0.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 65,
+    "undetected": 65
+   },
    "fingerprint": "v1.0|https://github.com/redlife098/Loomis-vr/releases/download/v1.0/Loomis-1.0.apk|210973659",
+   "level": "clean",
    "name": "Loomis-vr",
    "package": "com.loomis.stream",
    "releaseTag": "v1.0",
    "repository": "redlife098/Loomis-vr",
+   "scannedAt": "2026-12-29T17:48:32Z",
    "sha256": "05672637984090c0506368e02af73d55dda2b922994cafd4b47da400df606acc",
-   "status": "too_large",
-   "versionName": "1.0"
+   "status": "scanned",
+   "versionName": "1.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/05672637984090c0506368e02af73d55dda2b922994cafd4b47da400df606acc"
   },
   {
    "apkSize": 25178978,
@@ -8848,7 +8956,7 @@
   {
    "apkSize": 4152632,
    "apkUrl": "https://github.com/megabyte11/HyperSuck/releases/download/v1.5.1/HyperSuck-v1.5.1-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.5.1|https://github.com/megabyte11/HyperSuck/releases/download/v1.5.1/HyperSuck-v1.5.1-release.apk|4152632",
@@ -9146,29 +9254,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/fea8938ba63c63500fbb1f0fabb3fda5c3515642cee5a30c28638daa927a666c"
   },
   {
-   "apkSize": 6351480,
-   "apkUrl": "https://github.com/buguoshixc/mobile-agent/releases/download/v0.3.0/mobile-agent-v0.3.0.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "analysisId": "YzA2OTllMDk0NTg5YTc0YWMyNTM2ZGY2ZjI2ZGNlZTk6MTc5ODY2MDI1OA==",
+   "apkSize": 6403640,
+   "apkUrl": "https://github.com/buguoshixc/mobile-agent/releases/download/v0.4.0/mobile-agent-v0.4.0.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 68,
-    "undetected": 68
-   },
-   "fingerprint": "v0.3.0|https://github.com/buguoshixc/mobile-agent/releases/download/v0.3.0/mobile-agent-v0.3.0.apk|6351480",
-   "level": "clean",
+   "fingerprint": "v0.4.0|https://github.com/buguoshixc/mobile-agent/releases/download/v0.4.0/mobile-agent-v0.4.0.apk|6403640",
    "name": "mobile-agent",
    "package": "com.mobileagent.app",
-   "releaseTag": "v0.3.0",
+   "releaseTag": "v0.4.0",
    "repository": "buguoshixc/mobile-agent",
-   "scannedAt": "2026-12-29T17:29:26Z",
-   "sha256": "a79b21aa3074c4130bf6d36200b6d71e63ad68694bb38c37bb88095bbc84201f",
-   "status": "scanned",
-   "versionName": "0.3.0",
-   "vtUrl": "https://www.virustotal.com/gui/file/a79b21aa3074c4130bf6d36200b6d71e63ad68694bb38c37bb88095bbc84201f"
+   "sha256": "2a45d5ecd3a8db25248262f4b013c7a10e01e85af7cba89ac71375e458f0e578",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.4.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/2a45d5ecd3a8db25248262f4b013c7a10e01e85af7cba89ac71375e458f0e578"
   },
   {
    "apkSize": 27282215,
@@ -9461,29 +9561,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/aa9d642557e5149ffbd8ac2e8754ba94fda315475ce7619ae6021e7a304f3802"
   },
   {
-   "apkSize": 3522755,
-   "apkUrl": "https://github.com/myuverr/codecobo/releases/download/v0.7.0/Codecobo-0.7.0-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
-   "detections": [],
+   "analysisId": "ZTBiNDA2YjM3YWIwZmY2NTRlNTUwZWFiYWQ3MDRkMDc6MTc5ODY2MDI4OQ==",
+   "apkSize": 3562595,
+   "apkUrl": "https://github.com/myuverr/codecobo/releases/download/v0.7.1/Codecobo-0.7.1-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 57,
-    "undetected": 57
-   },
-   "fingerprint": "v0.7.0|https://github.com/myuverr/codecobo/releases/download/v0.7.0/Codecobo-0.7.0-release.apk|3522755",
-   "level": "clean",
+   "fingerprint": "v0.7.1|https://github.com/myuverr/codecobo/releases/download/v0.7.1/Codecobo-0.7.1-release.apk|3562595",
    "name": "Codecobo",
    "package": "com.myuverr.codecobo",
-   "releaseTag": "v0.7.0",
+   "releaseTag": "v0.7.1",
    "repository": "myuverr/codecobo",
-   "scannedAt": "2026-12-29T15:03:04Z",
-   "sha256": "79e801c5724b0b5cd65d72e92bdf5a51cb4f58cce067d114b4347efb40967c08",
-   "status": "scanned",
-   "versionName": "0.7.0",
-   "vtUrl": "https://www.virustotal.com/gui/file/79e801c5724b0b5cd65d72e92bdf5a51cb4f58cce067d114b4347efb40967c08"
+   "sha256": "cb1ff803140ce1d53aa37bcbf74324dd78b491320446e34fbedb2dc6bdceca59",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.7.1",
+   "vtUrl": "https://www.virustotal.com/gui/file/cb1ff803140ce1d53aa37bcbf74324dd78b491320446e34fbedb2dc6bdceca59"
   },
   {
    "apkSize": 160254345,
@@ -9755,7 +9847,7 @@
   {
    "apkSize": 2045322,
    "apkUrl": "https://github.com/iNexunx/NexRes/releases/download/v1.0.0/app-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v1.0.0|https://github.com/iNexunx/NexRes/releases/download/v1.0.0/app-release.apk|2045322",
@@ -10287,7 +10379,7 @@
   {
    "apkSize": 4704899,
    "apkUrl": "https://github.com/pkok1099/imgtxd-studio/releases/download/v3.5.1/GTA_Img_Studio.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v3.5.1|https://github.com/pkok1099/imgtxd-studio/releases/download/v3.5.1/GTA_Img_Studio.apk|4704899",
@@ -10629,7 +10721,7 @@
   {
    "apkSize": 42441178,
    "apkUrl": "https://github.com/lengaberk-corp/pavlikeq/releases/download/v1.1.1/PavlikEQ-1.1.1.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.1.1|https://github.com/lengaberk-corp/pavlikeq/releases/download/v1.1.1/PavlikEQ-1.1.1.apk|42441178",
    "name": "PavlikEQ",
@@ -10664,6 +10756,23 @@
    "status": "scanned",
    "versionName": "7.5.21",
    "vtUrl": "https://www.virustotal.com/gui/file/cc6da3d30f29be911e96239a60555b4e05c00092eb9cbcbd6cc56915ab9b1158"
+  },
+  {
+   "analysisId": "OTU3YTZmNDRlMTgyMGVkYjEyMWI0ZTAzNzFiMzUyZjE6MTc5ODY2MDMyMA==",
+   "apkSize": 3656896,
+   "apkUrl": "https://github.com/Felix-Jung/PermGuard/releases/download/v1.0.0/PermGuard-v1.0.0-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "distribution": "github",
+   "fingerprint": "v1.0.0|https://github.com/Felix-Jung/PermGuard/releases/download/v1.0.0/PermGuard-v1.0.0-release.apk|3656896",
+   "name": "PermGuard 轻权限",
+   "package": "com.permguard.app",
+   "releaseTag": "v1.0.0",
+   "repository": "Felix-Jung/PermGuard",
+   "sha256": "35127f90d831eb1010d0c4be09989bec111520d3f6ded3b52430e257f76d64d8",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.0.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/35127f90d831eb1010d0c4be09989bec111520d3f6ded3b52430e257f76d64d8"
   },
   {
    "apkSize": 2573891,
@@ -11571,15 +11680,16 @@
   {
    "apkSize": 87322777,
    "apkUrl": "https://github.com/riyadmondol2006/OpenACR/releases/download/v1.0.12/OpenACR-1.0.12-universal.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "VirusTotal request failed",
    "fingerprint": "v1.0.12|https://github.com/riyadmondol2006/OpenACR/releases/download/v1.0.12/OpenACR-1.0.12-universal.apk|87322777",
    "name": "OpenACR",
    "package": "com.riyadm.openacr",
    "releaseTag": "v1.0.12",
    "repository": "riyadmondol2006/OpenACR",
-   "status": "error",
+   "sha256": "b61169030b6d1c9c61a895f4ad848e1cd37f5ecabb15e335f711067f5bfb9e32",
+   "status": "not_found",
+   "uploadDeferred": true,
    "versionName": "1.0.12"
   },
   {
@@ -12257,35 +12367,29 @@
    "vtUrl": "https://www.virustotal.com/gui/file/744e3977d6395b01ecc62d2b69e27583c98c146ae21f96d1d1ddc2e79af9a577"
   },
   {
-   "apkSize": 62858811,
-   "apkUrl": "https://github.com/qpst4/XGesture/releases/download/v1.99.9/xgesture-1.99.9-full.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [
-    {
-     "category": "malicious",
-     "engine": "Tencent",
-     "result": "a.privacy.scrcontrol.b"
-    }
-   ],
+   "apkSize": 62905271,
+   "apkUrl": "https://github.com/qpst4/XGesture/releases/download/v1.99.11/xgesture-1.99.11-full.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
    "engines": {
     "harmless": 0,
-    "malicious": 1,
+    "malicious": 0,
     "suspicious": 0,
-    "total": 66,
-    "undetected": 65
+    "total": 62,
+    "undetected": 62
    },
-   "fingerprint": "v1.99.9|https://github.com/qpst4/XGesture/releases/download/v1.99.9/xgesture-1.99.9-full.apk|62858811",
-   "level": "low",
+   "fingerprint": "v1.99.11|https://github.com/qpst4/XGesture/releases/download/v1.99.11/xgesture-1.99.11-full.apk|62905271",
+   "level": "clean",
    "name": "XGesture",
    "package": "com.slideindex.app",
-   "releaseTag": "v1.99.9",
+   "releaseTag": "v1.99.11",
    "repository": "qpst4/XGesture",
-   "scannedAt": "2026-12-29T14:10:43Z",
-   "sha256": "fba6377cee6428516311b7dfdc458616ff95004e092b521f5a8d32cfb0713a66",
+   "scannedAt": "2026-12-30T14:23:09Z",
+   "sha256": "0677192a6c56211c6293febf5cebb8a1cc677054294fcb34fee2da4ec0abadba",
    "status": "scanned",
-   "versionName": "1.99.9",
-   "vtUrl": "https://www.virustotal.com/gui/file/fba6377cee6428516311b7dfdc458616ff95004e092b521f5a8d32cfb0713a66"
+   "versionName": "1.99.11",
+   "vtUrl": "https://www.virustotal.com/gui/file/0677192a6c56211c6293febf5cebb8a1cc677054294fcb34fee2da4ec0abadba"
   },
   {
    "apkSize": 1373252,
@@ -12874,31 +12978,31 @@
   },
   {
    "apkSize": 48727104,
-   "apkUrl": "https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.424/SyMorphe-1.1.424-no-license.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkUrl": "https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.431/SyMorphe-1.1.431-no-license.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "fingerprint": "symorphe-v1.1.424|https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.424/SyMorphe-1.1.424-no-license.apk|48727104",
+   "error": "VirusTotal request failed",
+   "fingerprint": "symorphe-v1.1.431|https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.431/SyMorphe-1.1.431-no-license.apk|48727104",
    "name": "SyMorphe",
    "package": "com.sylong.symorphe.nolicense",
-   "releaseTag": "symorphe-v1.1.424",
+   "releaseTag": "symorphe-v1.1.431",
    "repository": "SYLONG7708/Morphe",
-   "sha256": "a789550948a0dc6c2b893ff02aee935b7eb21c2560e4704b6124c25ca15ec3f3",
-   "status": "too_large",
-   "versionName": "1.1.424-no-license"
+   "status": "error",
+   "versionName": "1.1.431-no-license"
   },
   {
    "apkSize": 48727332,
-   "apkUrl": "https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.424/SyMorphe-1.1.424-licensed.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkUrl": "https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.431/SyMorphe-1.1.431-licensed.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "fingerprint": "symorphe-v1.1.424|https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.424/SyMorphe-1.1.424-licensed.apk|48727332",
+   "error": "VirusTotal request failed",
+   "fingerprint": "symorphe-v1.1.431|https://github.com/SYLONG7708/Morphe/releases/download/symorphe-v1.1.431/SyMorphe-1.1.431-licensed.apk|48727332",
    "name": "SyMorphe",
    "package": "com.sylong.symorphe",
-   "releaseTag": "symorphe-v1.1.424",
+   "releaseTag": "symorphe-v1.1.431",
    "repository": "SYLONG7708/Morphe",
-   "sha256": "eb947c44676d07f3ed8f3f11ce3c2e5c0fc944ac7a21bb1fb8535e5bc9a7cb19",
-   "status": "too_large",
-   "versionName": "1.1.424"
+   "status": "error",
+   "versionName": "1.1.431"
   },
   {
    "apkSize": 3936783,
@@ -13026,29 +13130,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/302ad9d2e75778d34a7761ac6fc5231bc833f16851d1e304e95d5f76f5965689"
   },
   {
-   "apkSize": 29456360,
-   "apkUrl": "https://github.com/moonheart/tailg-cast/releases/download/v0.7.0/tailg-cast-v0.7.0-release.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
-   "detections": [],
+   "analysisId": "ZWVmZWE5OWNkZmRlMWJhNTYzZThiNjA0YzgwZTk1MDU6MTc5ODY2MDQzNA==",
+   "apkSize": 29472740,
+   "apkUrl": "https://github.com/moonheart/tailg-cast/releases/download/v0.7.1/tailg-cast-v0.7.1-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 64,
-    "undetected": 64
-   },
-   "fingerprint": "v0.7.0|https://github.com/moonheart/tailg-cast/releases/download/v0.7.0/tailg-cast-v0.7.0-release.apk|29456360",
-   "level": "clean",
+   "fingerprint": "v0.7.1|https://github.com/moonheart/tailg-cast/releases/download/v0.7.1/tailg-cast-v0.7.1-release.apk|29472740",
    "name": "王者骑行助手（tailg-cast）",
    "package": "com.tailg.cast",
-   "releaseTag": "v0.7.0",
+   "releaseTag": "v0.7.1",
    "repository": "moonheart/tailg-cast",
-   "scannedAt": "2026-12-30T01:50:46Z",
-   "sha256": "3fdf72091504db15d5707bb908a8f011fb7308efc68eebc1921a4f944e62b61b",
-   "status": "scanned",
-   "versionName": "0.7.0",
-   "vtUrl": "https://www.virustotal.com/gui/file/3fdf72091504db15d5707bb908a8f011fb7308efc68eebc1921a4f944e62b61b"
+   "sha256": "ef78c7c93c4013bd223a1dd16dcc35e4be3d42a5a65e95e8467262a08c10f599",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.7.1",
+   "vtUrl": "https://www.virustotal.com/gui/file/ef78c7c93c4013bd223a1dd16dcc35e4be3d42a5a65e95e8467262a08c10f599"
   },
   {
    "apkSize": 3792970,
@@ -14151,7 +14247,7 @@
   {
    "apkSize": 55004083,
    "apkUrl": "https://github.com/xUmutKx/Pulse/releases/download/v2.8.40/Pulse-2.8.40-32bit.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v2.8.40|https://github.com/xUmutKx/Pulse/releases/download/v2.8.40/Pulse-2.8.40-32bit.apk|55004083",
    "name": "Pulse",
@@ -14266,18 +14362,29 @@
    "vtUrl": "https://www.virustotal.com/gui/file/d8f30a70df7a2eef4ccab9ef20d59d36792289c044d76e3b4e391ab7b3b31d54"
   },
   {
-   "apkSize": 36336872,
+   "apkSize": 10405380,
    "apkUrl": "https://github.com/varifocal/Vdex/releases/download/v1.0-public/Vdex-arm64-release.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 68,
+    "undetected": 68
+   },
    "fingerprint": "v1.0-public|https://github.com/varifocal/Vdex/releases/download/v1.0-public/Vdex-arm64-release.apk|36336872",
+   "level": "clean",
    "name": "Vdex",
    "package": "com.varifocal.vdex",
    "releaseTag": "v1.0-public",
    "repository": "varifocal/Vdex",
-   "sha256": "fb004b1d35be643fdf7e71c1f03c15fca69ddc02474b450e07451a23c8c992fb",
-   "status": "too_large",
-   "versionName": "1.0-public"
+   "scannedAt": "2026-12-29T16:18:24Z",
+   "sha256": "68ef1986a6cbe1eeb4f1fbafbe7e30fff3f37bbeba10c4f2f99aa04ae7d380be",
+   "status": "scanned",
+   "versionName": "1.0-public",
+   "vtUrl": "https://www.virustotal.com/gui/file/68ef1986a6cbe1eeb4f1fbafbe7e30fff3f37bbeba10c4f2f99aa04ae7d380be"
   },
   {
    "apkSize": 30270949,
@@ -14332,7 +14439,7 @@
   {
    "apkSize": 97287521,
    "apkUrl": "https://github.com/GiangDio/Vexel/releases/download/v1.0.0/Vexel_v1.0.0_Release.apk",
-   "checkedAt": "2026-12-24T07:14:41Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.0.0|https://github.com/GiangDio/Vexel/releases/download/v1.0.0/Vexel_v1.0.0_Release.apk|97287521",
    "name": "Vexel",
@@ -14530,29 +14637,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/c320f0f0cbbfe16c59a4ba6d1a0184c127911e513614e46bfe9335f60cd58333"
   },
   {
-   "apkSize": 3765841,
-   "apkUrl": "https://github.com/VoidedKN0X/CallCtrl/releases/download/v0.15.6/CallCtrl-v0.15.6.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
-   "detections": [],
+   "analysisId": "Njk2ZGE5MGNmYTBhOWZmYzVhZjU2ODk1ZTY4Y2MxOTQ6MTc5ODY2MDQ1OQ==",
+   "apkSize": 3782225,
+   "apkUrl": "https://github.com/VoidedKN0X/CallCtrl/releases/download/v0.15.7/CallCtrl-v0.15.7.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 68,
-    "undetected": 68
-   },
-   "fingerprint": "v0.15.6|https://github.com/VoidedKN0X/CallCtrl/releases/download/v0.15.6/CallCtrl-v0.15.6.apk|3765841",
-   "level": "clean",
+   "fingerprint": "v0.15.7|https://github.com/VoidedKN0X/CallCtrl/releases/download/v0.15.7/CallCtrl-v0.15.7.apk|3782225",
    "name": "CallCtrl",
    "package": "com.vknxworks.callctrl",
-   "releaseTag": "v0.15.6",
+   "releaseTag": "v0.15.7",
    "repository": "VoidedKN0X/CallCtrl",
-   "scannedAt": "2026-12-30T01:51:44Z",
-   "sha256": "b42f008372c205204ebd9b7b2073c33cb6b1e063ec72ad2fc68f2c5bb6bf18bd",
-   "status": "scanned",
-   "versionName": "0.15.6",
-   "vtUrl": "https://www.virustotal.com/gui/file/b42f008372c205204ebd9b7b2073c33cb6b1e063ec72ad2fc68f2c5bb6bf18bd"
+   "sha256": "084f415b1a63a6e0681ecdf11242cfcd871b62998cb18da9cd00fb304eccf142",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.15.7",
+   "vtUrl": "https://www.virustotal.com/gui/file/084f415b1a63a6e0681ecdf11242cfcd871b62998cb18da9cd00fb304eccf142"
   },
   {
    "apkSize": 15004585,
@@ -14794,29 +14893,21 @@
    "versionName": "0.1.1"
   },
   {
-   "apkSize": 17492289,
-   "apkUrl": "https://github.com/weijievpl/whale-vc/releases/download/v0.9.10/app-release.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
-   "detections": [],
+   "analysisId": "ZDc5OWUzOTViM2EzYzYxMTI0MDA5MzE2ZDg3NmEyMjA6MTc5ODY2MDQ5Mg==",
+   "apkSize": 17796957,
+   "apkUrl": "https://github.com/weijievpl/whale-vc/releases/download/v0.9.11/app-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v0.9.10|https://github.com/weijievpl/whale-vc/releases/download/v0.9.10/app-release.apk|17492289",
-   "level": "clean",
+   "fingerprint": "v0.9.11|https://github.com/weijievpl/whale-vc/releases/download/v0.9.11/app-release.apk|17796957",
    "name": "鲸变 · WhaleVC",
    "package": "com.whalevc.app",
-   "releaseTag": "v0.9.10",
+   "releaseTag": "v0.9.11",
    "repository": "weijievpl/whale-vc",
-   "scannedAt": "2026-12-30T01:53:04Z",
-   "sha256": "3ace3020bbe3b7f4477de657a947abb62890eed8df65f0cd4d86acd741bae892",
-   "status": "scanned",
-   "versionName": "0.9.10",
-   "vtUrl": "https://www.virustotal.com/gui/file/3ace3020bbe3b7f4477de657a947abb62890eed8df65f0cd4d86acd741bae892"
+   "sha256": "5d5074216743244434d4bd7c6ebbbc18178782e69656044985adf7ccfbf0249a",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.9.11",
+   "vtUrl": "https://www.virustotal.com/gui/file/5d5074216743244434d4bd7c6ebbbc18178782e69656044985adf7ccfbf0249a"
   },
   {
    "apkSize": 4264645,
@@ -14919,18 +15010,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/f6c4a647a6fa41b188ecd13727fcf802c5397c0b50517c24f6ffdd9b6a7bf5a9"
   },
   {
-   "apkSize": 123443620,
-   "apkUrl": "https://github.com/Hy-ou/workbuddy-agent-apk/releases/download/v3.18.0/Workbuddy-Agent-3.18.0.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "apkSize": 123665276,
+   "apkUrl": "https://github.com/Hy-ou/workbuddy-agent-apk/releases/download/v3.19.0/Workbuddy-Agent-3.19.0.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "VirusTotal request failed",
-   "fingerprint": "v3.18.0|https://github.com/Hy-ou/workbuddy-agent-apk/releases/download/v3.18.0/Workbuddy-Agent-3.18.0.apk|123443620",
+   "fingerprint": "v3.19.0|https://github.com/Hy-ou/workbuddy-agent-apk/releases/download/v3.19.0/Workbuddy-Agent-3.19.0.apk|123665276",
    "name": "workbuddy-agent-apk",
    "package": "com.workbuddy2api.panel",
-   "releaseTag": "v3.18.0",
+   "releaseTag": "v3.19.0",
    "repository": "Hy-ou/workbuddy-agent-apk",
    "status": "error",
-   "versionName": "3.18.0"
+   "versionName": "3.19.0"
   },
   {
    "apkSize": 3314501,
@@ -15136,9 +15227,9 @@
    "vtUrl": "https://www.virustotal.com/gui/file/713e4fb23117c42955941d0be061ae45736b3bbcb2da118b4dcd33219a440894"
   },
   {
-   "apkSize": 31626888,
-   "apkUrl": "https://github.com/uamo11/OpenManager/releases/download/v3.8.34/OpenManager-v3.8.34-release.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
+   "apkSize": 31827281,
+   "apkUrl": "https://github.com/uamo11/OpenManager/releases/download/v3.8.35/OpenManager-v3.8.35-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "detections": [
     {
      "category": "malicious",
@@ -15151,20 +15242,20 @@
     "harmless": 0,
     "malicious": 1,
     "suspicious": 0,
-    "total": 63,
-    "undetected": 62
+    "total": 59,
+    "undetected": 58
    },
-   "fingerprint": "v3.8.34|https://github.com/uamo11/OpenManager/releases/download/v3.8.34/OpenManager-v3.8.34-release.apk|31626888",
+   "fingerprint": "v3.8.35|https://github.com/uamo11/OpenManager/releases/download/v3.8.35/OpenManager-v3.8.35-release.apk|31827281",
    "level": "low",
    "name": "OpenManager",
    "package": "com.y.om",
-   "releaseTag": "v3.8.34",
+   "releaseTag": "v3.8.35",
    "repository": "uamo11/OpenManager",
-   "scannedAt": "2026-12-29T22:55:11Z",
-   "sha256": "d6625166e5344dbd6d70ea59b3c695d10cf384f5486f49a7f3d33fb139e9f607",
+   "scannedAt": "2026-12-30T09:45:10Z",
+   "sha256": "90fca054f7f62978cde61aaff62e52f191646c63ce69751ee744af2621f2a953",
    "status": "scanned",
-   "versionName": "3.8.34",
-   "vtUrl": "https://www.virustotal.com/gui/file/d6625166e5344dbd6d70ea59b3c695d10cf384f5486f49a7f3d33fb139e9f607"
+   "versionName": "3.8.35",
+   "vtUrl": "https://www.virustotal.com/gui/file/90fca054f7f62978cde61aaff62e52f191646c63ce69751ee744af2621f2a953"
   },
   {
    "apkSize": 1788568,
@@ -15787,7 +15878,7 @@
   {
    "apkSize": 34815000,
    "apkUrl": "https://github.com/needanapp-de/myzel/releases/download/myzel-0.24.4/myzel-0.24.4.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "myzel-0.24.4|https://github.com/needanapp-de/myzel/releases/download/myzel-0.24.4/myzel-0.24.4.apk|34815000",
    "name": "myzel",
@@ -16244,29 +16335,21 @@
    "versionName": "1.1.0"
   },
   {
-   "apkSize": 11076150,
-   "apkUrl": "https://github.com/yukiryo/deepal-toolbox/releases/download/v2.5.2/deepal-l06-toolbox-2.5.2.apk",
-   "checkedAt": "2026-12-24T07:14:41Z",
-   "detections": [],
+   "analysisId": "Zjg4ZjM2MDhiMmRjOTNiYTI5MTM3NzBiNjRlZGMxN2E6MTc5ODY2MDU3MA==",
+   "apkSize": 11246890,
+   "apkUrl": "https://github.com/yukiryo/deepal-toolbox/releases/download/v2.6.0/deepal-l06-toolbox-2.6.0.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v2.5.2|https://github.com/yukiryo/deepal-toolbox/releases/download/v2.5.2/deepal-l06-toolbox-2.5.2.apk|11076150",
-   "level": "clean",
+   "fingerprint": "v2.6.0|https://github.com/yukiryo/deepal-toolbox/releases/download/v2.6.0/deepal-l06-toolbox-2.6.0.apk|11246890",
    "name": "深蓝L06工具箱",
    "package": "dev.deepal.toolbox",
-   "releaseTag": "v2.5.2",
+   "releaseTag": "v2.6.0",
    "repository": "yukiryo/deepal-toolbox",
-   "scannedAt": "2026-12-23T18:05:55Z",
-   "sha256": "cef6e3dee443f0bdf74fe79561f008d61a6f74eff4386566bd733a65f4a9f9f1",
-   "status": "scanned",
-   "versionName": "2.5.2",
-   "vtUrl": "https://www.virustotal.com/gui/file/cef6e3dee443f0bdf74fe79561f008d61a6f74eff4386566bd733a65f4a9f9f1"
+   "sha256": "6290787d88ba67fc2a2291ea337451973fae80c7f549eef95e1bbd7861e994f5",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "2.6.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/6290787d88ba67fc2a2291ea337451973fae80c7f549eef95e1bbd7861e994f5"
   },
   {
    "apkSize": 118927462,
@@ -16360,7 +16443,7 @@
   {
    "apkSize": 52716888,
    "apkUrl": "https://github.com/SAKTHIVEL280/wallhue/releases/download/v1.0.2/Wallhue-v1.0.2.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.0.2|https://github.com/SAKTHIVEL280/wallhue/releases/download/v1.0.2/Wallhue-v1.0.2.apk|52716888",
    "name": "Wallhue",
@@ -16558,18 +16641,35 @@
    "vtUrl": "https://www.virustotal.com/gui/file/295939ef1251066a986303a2f677102ec6e039447248e9badd3c7302c5be2b4e"
   },
   {
-   "apkSize": 35955505,
-   "apkUrl": "https://github.com/itzmejanak/iCode/releases/download/v1.4.0/iCode-1.4.0-arm64-v8a.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "apkSize": 35980081,
+   "apkUrl": "https://github.com/itzmejanak/iCode/releases/download/v1.4.1/iCode-1.4.1-arm64-v8a.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [
+    {
+     "category": "malicious",
+     "engine": "DrWeb",
+     "result": "Tool.Linux.Proot.1"
+    }
+   ],
    "distribution": "github",
-   "error": "download failed: HTTPError",
-   "fingerprint": "v1.4.0|https://github.com/itzmejanak/iCode/releases/download/v1.4.0/iCode-1.4.0-arm64-v8a.apk|35955505",
+   "engines": {
+    "harmless": 0,
+    "malicious": 1,
+    "suspicious": 0,
+    "total": 64,
+    "undetected": 63
+   },
+   "fingerprint": "v1.4.1|https://github.com/itzmejanak/iCode/releases/download/v1.4.1/iCode-1.4.1-arm64-v8a.apk|35980081",
+   "level": "low",
    "name": "iCode",
    "package": "dev.icode.mobile",
-   "releaseTag": "v1.4.0",
+   "releaseTag": "v1.4.1",
    "repository": "itzmejanak/iCode",
-   "status": "error",
-   "versionName": "1.4.0"
+   "scannedAt": "2026-12-30T16:23:51Z",
+   "sha256": "8ffde653f6bf075451435a04a8d926dddf806575b424dd63c190210a4a4188d1",
+   "status": "scanned",
+   "versionName": "1.4.1",
+   "vtUrl": "https://www.virustotal.com/gui/file/8ffde653f6bf075451435a04a8d926dddf806575b424dd63c190210a4a4188d1"
   },
   {
    "apkSize": 7364693,
@@ -16734,18 +16834,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/5ca4f8efdca729ca1b5f83b3af92a0938e3ac91b9288db7dce1783d54aac420d"
   },
   {
-   "apkSize": 21333980,
-   "apkUrl": "https://github.com/Kryvanta/Olyvexis/releases/download/v1.5.1/Olyvexis-1.5.1.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "analysisId": "OGM5YWQ1NGQ4MTc3ZjE1ZGFkZmRlZjc4Yjc2ODg5YTg6MTc5ODY2MDYxOA==",
+   "apkSize": 21334800,
+   "apkUrl": "https://github.com/Kryvanta/Olyvexis/releases/download/v1.5.2/Olyvexis-1.5.2.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: HTTPError",
-   "fingerprint": "v1.5.1|https://github.com/Kryvanta/Olyvexis/releases/download/v1.5.1/Olyvexis-1.5.1.apk|21333980",
+   "fingerprint": "v1.5.2|https://github.com/Kryvanta/Olyvexis/releases/download/v1.5.2/Olyvexis-1.5.2.apk|21334800",
    "name": "Olyvexis",
    "package": "dev.kryvanta.olyvexis",
-   "releaseTag": "v1.5.1",
+   "releaseTag": "v1.5.2",
    "repository": "Kryvanta/Olyvexis",
-   "status": "error",
-   "versionName": "1.5.1"
+   "sha256": "c516b5fdd0951ae9d93a2e120e7bf4e807f7ff3efd0d972ee82f9ecbec6ef9c8",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.5.2",
+   "vtUrl": "https://www.virustotal.com/gui/file/c516b5fdd0951ae9d93a2e120e7bf4e807f7ff3efd0d972ee82f9ecbec6ef9c8"
   },
   {
    "apkSize": 45656582,
@@ -17066,7 +17169,7 @@
   {
    "apkSize": 35872759,
    "apkUrl": "https://github.com/murordev/MuraByte/releases/download/v1.0.8/MuraByte-v1.0.8.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.0.8|https://github.com/murordev/MuraByte/releases/download/v1.0.8/MuraByte-v1.0.8.apk|35872759",
    "name": "MuraByte-pixel",
@@ -17476,18 +17579,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/66248c033867eac6b381ded4263268893d1826202f2d9334eafff6367cf452a5"
   },
   {
+   "analysisId": "YjIzYmU5MDAzODFmZjkzZGJlYjZmNzU0NDc0MDhlMDU6MTc5ODY2MDY0NQ==",
    "apkSize": 2770667,
-   "apkUrl": "https://github.com/OneUI-Mods/sim-pilot/releases/download/v1.12.0/SIM-Pilot-1.12.0-release.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "apkUrl": "https://github.com/OneUI-Mods/sim-pilot/releases/download/v1.12.2/SIM-Pilot-1.12.2-release.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: HTTPError",
-   "fingerprint": "v1.12.0|https://github.com/OneUI-Mods/sim-pilot/releases/download/v1.12.0/SIM-Pilot-1.12.0-release.apk|2770667",
+   "fingerprint": "v1.12.2|https://github.com/OneUI-Mods/sim-pilot/releases/download/v1.12.2/SIM-Pilot-1.12.2-release.apk|2770667",
    "name": "SIM Pilot",
    "package": "dev.simpilot",
-   "releaseTag": "v1.12.0",
+   "releaseTag": "v1.12.2",
    "repository": "OneUI-Mods/sim-pilot",
-   "status": "error",
-   "versionName": "1.12.0"
+   "sha256": "dc646647e6df459a68a3849b1b6c7f1796da17f686eeffa1ce5bda92ac6f9ad5",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.12.2",
+   "vtUrl": "https://www.virustotal.com/gui/file/dc646647e6df459a68a3849b1b6c7f1796da17f686eeffa1ce5bda92ac6f9ad5"
   },
   {
    "apkSize": 6951841,
@@ -17667,7 +17773,7 @@
   {
    "apkSize": 99371154,
    "apkUrl": "https://github.com/xiaoran7/Osmat/releases/download/v2.9.8/Osmat-v2.9.8-android-arm64-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v2.9.8|https://github.com/xiaoran7/Osmat/releases/download/v2.9.8/Osmat-v2.9.8-android-arm64-release.apk|99371154",
    "name": "Osmat",
@@ -17809,7 +17915,7 @@
   {
    "apkSize": 34821000,
    "apkUrl": "https://github.com/zyfcjtc/CourtyardCompanion/releases/download/v0.4.6/CourtyardCompanion-full.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.4.6|https://github.com/zyfcjtc/CourtyardCompanion/releases/download/v0.4.6/CourtyardCompanion-full.apk|34821000",
    "name": "CourtyardCompanion",
@@ -18331,7 +18437,7 @@
   {
    "apkSize": 22187069,
    "apkUrl": "https://github.com/AliAlNadawi/Captain-Tool/releases/download/v2.5.1/CaptainTools-v2.5.2-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v2.5.1|https://github.com/AliAlNadawi/Captain-Tool/releases/download/v2.5.1/CaptainTools-v2.5.2-release.apk|22187069",
@@ -18407,16 +18513,27 @@
   {
    "apkSize": 46112275,
    "apkUrl": "https://github.com/stixez/droid-mcp/releases/download/v0.23.0/droid-mcp-0.23.0-arm64-v8a.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
    "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 68,
+    "undetected": 68
+   },
    "fingerprint": "v0.23.0|https://github.com/stixez/droid-mcp/releases/download/v0.23.0/droid-mcp-0.23.0-arm64-v8a.apk|46112275",
+   "level": "clean",
    "name": "droid-mcp",
    "package": "io.droidmcp.app",
    "releaseTag": "v0.23.0",
    "repository": "stixez/droid-mcp",
+   "scannedAt": "2026-12-30T06:25:25Z",
    "sha256": "b74dbe54891e09afbd43e69110adb6c8c219ae35ed95e9a070fb21c3502f0b05",
-   "status": "too_large",
-   "versionName": "0.23.0"
+   "status": "scanned",
+   "versionName": "0.23.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/b74dbe54891e09afbd43e69110adb6c8c219ae35ed95e9a070fb21c3502f0b05"
   },
   {
    "apkSize": 3287388,
@@ -18819,18 +18936,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/5380b88fb49a25d84944cdb024e86bfabcd432298346f44a62c1d68af5627879"
   },
   {
-   "apkSize": 59127504,
-   "apkUrl": "https://github.com/colonelpanic8/freefall/releases/download/v0.26.0/freefall.apk",
-   "checkedAt": "2026-12-30T11:58:19Z",
+   "analysisId": "YTk2YTVhOTcwZWQ0YTc1YWViNDZlMmFiZmFkMTYyNWE6MTc5ODY2MDY3Nw==",
+   "apkSize": 2821048,
+   "apkUrl": "https://github.com/colonelpanic8/freefall/releases/download/v0.27.0/freefall-wear.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: HTTPError",
-   "fingerprint": "v0.26.0|https://github.com/colonelpanic8/freefall/releases/download/v0.26.0/freefall.apk|59127504",
+   "fingerprint": "v0.27.0|https://github.com/colonelpanic8/freefall/releases/download/v0.27.0/freefall-wear.apk|2821048",
    "name": "Freefall",
    "package": "io.github.colonelpanic8.freefall",
-   "releaseTag": "v0.26.0",
+   "releaseTag": "v0.27.0",
    "repository": "colonelpanic8/freefall",
-   "status": "error",
-   "versionName": "0.26.0"
+   "sha256": "d652f85b7ed56c347b2b5b30fcbc1c8a09227f328882cf75fba8d947dab72a24",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.27.0",
+   "vtUrl": "https://www.virustotal.com/gui/file/d652f85b7ed56c347b2b5b30fcbc1c8a09227f328882cf75fba8d947dab72a24"
   },
   {
    "apkSize": 3465924,
@@ -18974,7 +19094,7 @@
   {
    "apkSize": 38445457,
    "apkUrl": "https://github.com/ezn24/DroidCar/releases/download/v1.49.337/DroidCar-v1.49.337-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.49.337|https://github.com/ezn24/DroidCar/releases/download/v1.49.337/DroidCar-v1.49.337-release.apk|38445457",
    "name": "DroidCar",
@@ -19013,7 +19133,7 @@
   {
    "apkSize": 5704177,
    "apkUrl": "https://github.com/eVersor-HN/ANONYM/releases/download/v0.3.5/FindAnonymity-0.3.5.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v0.3.5|https://github.com/eVersor-HN/ANONYM/releases/download/v0.3.5/FindAnonymity-0.3.5.apk|5704177",
@@ -19347,7 +19467,7 @@
   {
    "apkSize": 51179624,
    "apkUrl": "https://github.com/jaswantk917/tring-recorder/releases/download/v1.27/tring-recorder-1.27.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.27|https://github.com/jaswantk917/tring-recorder/releases/download/v1.27/tring-recorder-1.27.apk|51179624",
    "name": "Tring++",
@@ -19386,7 +19506,7 @@
   {
    "apkSize": 39763615,
    "apkUrl": "https://github.com/Kailian5922/agy-go/releases/download/v2.1.0/agy-go-arm64-proot.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v2.1.0|https://github.com/Kailian5922/agy-go/releases/download/v2.1.0/agy-go-arm64-proot.apk|39763615",
    "name": "agy-go",
@@ -20020,7 +20140,7 @@
   {
    "apkSize": 47657668,
    "apkUrl": "https://github.com/WeiQiLuo-HIAS/ShellMind/releases/download/v4.5.0/ShellMind-v4.5.0.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v4.5.0|https://github.com/WeiQiLuo-HIAS/ShellMind/releases/download/v4.5.0/ShellMind-v4.5.0.apk|47657668",
    "name": "ShellMind",
@@ -20215,7 +20335,7 @@
   {
    "apkSize": 37038664,
    "apkUrl": "https://github.com/THOMASZIMMER13/xfiles/releases/download/v1.2.0/xfiles-1.2.0-arm64.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.2.0|https://github.com/THOMASZIMMER13/xfiles/releases/download/v1.2.0/xfiles-1.2.0-arm64.apk|37038664",
    "name": "XFiles",
@@ -20810,7 +20930,7 @@
   {
    "apkSize": 8100234,
    "apkUrl": "https://github.com/JIAnnLee22/AutoTouch/releases/download/v0.2.3/FunnyTool-v0.2.3-arm64-v8a-release.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "error": "download failed: HTTPError",
    "fingerprint": "v0.2.3|https://github.com/JIAnnLee22/AutoTouch/releases/download/v0.2.3/FunnyTool-v0.2.3-arm64-v8a-release.apk|8100234",
@@ -21044,7 +21164,7 @@
   {
    "apkSize": 250051600,
    "apkUrl": "https://github.com/JuninSB/codex-android/releases/download/v2.2.1/codex-mobile-arm64.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v2.2.1|https://github.com/JuninSB/codex-android/releases/download/v2.2.1/codex-mobile-arm64.apk|250051600",
    "name": "Codex Mobile",
@@ -21231,18 +21351,18 @@
    "vtUrl": "https://www.virustotal.com/gui/file/d2210a4f5c0ae5764fa93cfaec666c5be4d6e372576dc7bb6e6a33ff2d5da81c"
   },
   {
-   "apkSize": 272627794,
-   "apkUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.44/kiosk-satellite-2026.12.44.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkSize": 276393966,
+   "apkUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.45/kiosk-satellite-2026.12.45.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "fingerprint": "2026.12.44|https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.44/kiosk-satellite-2026.12.44.apk|272627794",
+   "error": "VirusTotal request failed",
+   "fingerprint": "2026.12.45|https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.45/kiosk-satellite-2026.12.45.apk|276393966",
    "name": "kiosk-satellite",
    "package": "me.jxl.kiosk_satellite",
-   "releaseTag": "2026.12.44",
+   "releaseTag": "2026.12.45",
    "repository": "jxlarrea/kiosk-satellite",
-   "sha256": "d0be7ce973878834fd91abb14e3b17e63564242c622c6e4b286fcb4281810ea7",
-   "status": "too_large",
-   "versionName": "2026.12.44"
+   "status": "error",
+   "versionName": "2026.12.45"
   },
   {
    "apkSize": 19039107,
@@ -21516,18 +21636,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/e87cbafda5643c1bcd0c4df1e9934203369b5b9672a7f3fead9a6daf188c3397"
   },
   {
+   "analysisId": "NDc2ZjkyNGQ4YTQ4YTQ5NDdjOWZiMjcwNzc2MThiMWU6MTc5ODY2MTY4NQ==",
    "apkSize": 4104762,
    "apkUrl": "https://github.com/xScropy/HomeNet/releases/download/v1.2.1/HomeNet.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "error": "download failed: HTTPError",
    "fingerprint": "v1.2.1|https://github.com/xScropy/HomeNet/releases/download/v1.2.1/HomeNet.apk|4104762",
    "name": "HomeNet",
    "package": "net.homenet",
    "releaseTag": "v1.2.1",
    "repository": "xScropy/HomeNet",
-   "status": "error",
-   "versionName": "1.2.1"
+   "sha256": "e92db82fe36f0a19b535d35d500c307de60b1658a5c1c3c3464496ff17fbdd5c",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "1.2.1",
+   "vtUrl": "https://www.virustotal.com/gui/file/e92db82fe36f0a19b535d35d500c307de60b1658a5c1c3c3464496ff17fbdd5c"
   },
   {
    "apkSize": 3483722,
@@ -21882,7 +22005,7 @@
   {
    "apkSize": 105327602,
    "apkUrl": "https://github.com/RayforLoy/CV10-projector/releases/download/v0.1.9/CV10-Projector-v0.1.9-universal.apk",
-   "checkedAt": "2026-12-23T10:40:14Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.1.9|https://github.com/RayforLoy/CV10-projector/releases/download/v0.1.9/CV10-Projector-v0.1.9-universal.apk|105327602",
    "name": "CV10 Projector · CV10 投屏",
@@ -22154,29 +22277,21 @@
    "vtUrl": "https://www.virustotal.com/gui/file/1ea06ef1fa7295ba9b5a4ba24277b1719e0f525e2e1fd3c08f2ee4d9fca24bb1"
   },
   {
-   "apkSize": 14174822,
-   "apkUrl": "https://github.com/The-Veil-Foundation/veil-android/releases/download/v0.5.6/veil-0.5.6-fdroid-universal.apk",
-   "checkedAt": "2026-12-30T01:23:17Z",
-   "detections": [],
+   "analysisId": "ZGJhMjQ0MjY0ZDA2MDFhZWRiOGRkNjkwY2VhNGU4MjM6MTc5ODY2MDc0MA==",
+   "apkSize": 13486906,
+   "apkUrl": "https://github.com/The-Veil-Foundation/veil-android/releases/download/v0.5.7/veil-0.5.7-fdroid-universal.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
-   "engines": {
-    "harmless": 0,
-    "malicious": 0,
-    "suspicious": 0,
-    "total": 67,
-    "undetected": 67
-   },
-   "fingerprint": "v0.5.6|https://github.com/The-Veil-Foundation/veil-android/releases/download/v0.5.6/veil-0.5.6-fdroid-universal.apk|14174822",
-   "level": "clean",
+   "fingerprint": "v0.5.7|https://github.com/The-Veil-Foundation/veil-android/releases/download/v0.5.7/veil-0.5.7-fdroid-universal.apk|13486906",
    "name": "Veil",
    "package": "org.veil.app",
-   "releaseTag": "v0.5.6",
+   "releaseTag": "v0.5.7",
    "repository": "The-Veil-Foundation/veil-android",
-   "scannedAt": "2026-12-29T18:07:26Z",
-   "sha256": "625dbd7a51e0a25a249db2963158e5f131f54f5cb24d22ebc4cc177758649b90",
-   "status": "scanned",
-   "versionName": "0.5.6",
-   "vtUrl": "https://www.virustotal.com/gui/file/625dbd7a51e0a25a249db2963158e5f131f54f5cb24d22ebc4cc177758649b90"
+   "sha256": "8844ce024e68c748f5c741f5c427c7b00e6642c39de23ff498ed20452ce331bf",
+   "status": "pending",
+   "submittedAt": "2026-12-30T19:40:52Z",
+   "versionName": "0.5.7",
+   "vtUrl": "https://www.virustotal.com/gui/file/8844ce024e68c748f5c741f5c427c7b00e6642c39de23ff498ed20452ce331bf"
   },
   {
    "apkSize": 118956234,
@@ -22281,7 +22396,7 @@
   {
    "apkSize": 131964459,
    "apkUrl": "https://github.com/fora2323/Sketchware-DayGreen/releases/download/v8.0.14-daygreen-release/app-release-android26.apk",
-   "checkedAt": "2026-12-25T10:09:49Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v8.0.14-daygreen-release|https://github.com/fora2323/Sketchware-DayGreen/releases/download/v8.0.14-daygreen-release/app-release-android26.apk|131964459",
    "name": "Sketchware-DayGreen",
@@ -22345,7 +22460,7 @@
   {
    "apkSize": 48171644,
    "apkUrl": "https://github.com/ivLis-Studio/nearclip/releases/download/v1.10.0/Nearclip-Android.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v1.10.0|https://github.com/ivLis-Studio/nearclip/releases/download/v1.10.0/Nearclip-Android.apk|48171644",
    "name": "nearclip",
@@ -22384,7 +22499,7 @@
   {
    "apkSize": 36559800,
    "apkUrl": "https://github.com/Enlightened-Republic/Caelza/releases/download/v0.8.15/caelza-app-0.8.15.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v0.8.15|https://github.com/Enlightened-Republic/Caelza/releases/download/v0.8.15/caelza-app-0.8.15.apk|36559800",
    "name": "Caelza",
@@ -22398,7 +22513,7 @@
   {
    "apkSize": 166481297,
    "apkUrl": "https://github.com/whr0115/March7thAssistant-Android/releases/download/v2027.3.0/March7thAssistant_android.apk",
-   "checkedAt": "2026-12-23T10:40:14Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v2027.3.0|https://github.com/whr0115/March7thAssistant-Android/releases/download/v2027.3.0/March7thAssistant_android.apk|166481297",
    "name": "March7thAssistant-Android",
@@ -22487,7 +22602,7 @@
   {
    "apkSize": 81737357,
    "apkUrl": "https://github.com/steve19860004/live-subtitle/releases/download/build-43/LiveSubtitle-build43.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "build-43|https://github.com/steve19860004/live-subtitle/releases/download/build-43/LiveSubtitle-build43.apk|81737357",
    "name": "即時繁中字幕（免 Root）",
@@ -22576,7 +22691,7 @@
   {
    "apkSize": 88158472,
    "apkUrl": "https://github.com/hguy93566-sys/xiaoxin-pad-pro-2025-optimizer/releases/download/v7.8.0/XiaoxinPadPro2025-Optimizer-v7.8.0-YouTubeVoiceAI.apk",
-   "checkedAt": "2026-12-23T10:40:14Z",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "distribution": "github",
    "fingerprint": "v7.8.0|https://github.com/hguy93566-sys/xiaoxin-pad-pro-2025-optimizer/releases/download/v7.8.0/XiaoxinPadPro2025-Optimizer-v7.8.0-YouTubeVoiceAI.apk|88158472",
    "name": "Xiaoxin Pad Pro 12.7 (2025) Optimizer v2.0",
@@ -22694,9 +22809,34 @@
    "vtUrl": "https://www.virustotal.com/gui/file/8cfe68bbaf1632a2c391719ad6e41f19bee2d81d67a2406dbc8305d7356be7c9"
   },
   {
-   "apkSize": 5669006,
-   "apkUrl": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.4/app-release-sign.apk",
-   "checkedAt": "2026-12-29T17:02:02Z",
+   "apkSize": 4292044,
+   "apkUrl": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.5/app-foss.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
+   "detections": [],
+   "distribution": "github",
+   "engines": {
+    "harmless": 0,
+    "malicious": 0,
+    "suspicious": 0,
+    "total": 68,
+    "undetected": 68
+   },
+   "fingerprint": "v2.5.5|https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.5/app-foss.apk|4292044",
+   "level": "clean",
+   "name": "ShizuCoreFetch FOSS",
+   "package": "xyz.siwane.shizucorefetch.fdroid",
+   "releaseTag": "v2.5.5",
+   "repository": "elhizazi1/ShizuCoreFetch",
+   "scannedAt": "2026-12-30T14:07:17Z",
+   "sha256": "b6aa726388f7caa843de7a813f6627a2683fdb579dc0528226dfbde418782719",
+   "status": "scanned",
+   "versionName": "2.5.5-foss",
+   "vtUrl": "https://www.virustotal.com/gui/file/b6aa726388f7caa843de7a813f6627a2683fdb579dc0528226dfbde418782719"
+  },
+  {
+   "apkSize": 5709966,
+   "apkUrl": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.5/app-release-sign.apk",
+   "checkedAt": "2026-12-30T19:40:52Z",
    "detections": [
     {
      "category": "malicious",
@@ -22709,20 +22849,20 @@
     "harmless": 0,
     "malicious": 1,
     "suspicious": 0,
-    "total": 67,
-    "undetected": 66
+    "total": 68,
+    "undetected": 67
    },
-   "fingerprint": "v2.5.4|https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.4/app-release-sign.apk|5669006",
+   "fingerprint": "v2.5.5|https://github.com/elhizazi1/ShizuCoreFetch/releases/download/v2.5.5/app-release-sign.apk|5709966",
    "level": "low",
    "name": "ShizuCoreFetch",
    "package": "xyz.siwane.shizucorefetch",
-   "releaseTag": "v2.5.4",
+   "releaseTag": "v2.5.5",
    "repository": "elhizazi1/ShizuCoreFetch",
-   "scannedAt": "2026-12-29T14:55:16Z",
-   "sha256": "f1aaa70bba5d22ece78d98a148ccf6a34f9156a109d35f6134b78b115902746e",
+   "scannedAt": "2026-12-30T11:33:34Z",
+   "sha256": "857cbd6f600247246c16aa2a75538a3e144a7b845b79ebb3e6e0133da891f096",
    "status": "scanned",
-   "versionName": "2.5.4",
-   "vtUrl": "https://www.virustotal.com/gui/file/f1aaa70bba5d22ece78d98a148ccf6a34f9156a109d35f6134b78b115902746e"
+   "versionName": "2.5.5",
+   "vtUrl": "https://www.virustotal.com/gui/file/857cbd6f600247246c16aa2a75538a3e144a7b845b79ebb3e6e0133da891f096"
   },
   {
    "apkSize": 89082034,
@@ -22739,21 +22879,21 @@
    "versionName": "1.0.97"
   }
  ],
- "catalogGeneratedAt": "2026-12-30T11:31:29.681664+00:00",
- "generatedAt": "2026-12-30T12:44:22Z",
+ "catalogGeneratedAt": "2026-12-30T19:16:29.461825+00:00",
+ "generatedAt": "2026-12-30T20:19:09Z",
  "schemaVersion": 1,
  "summary": {
-  "done": 77,
-  "eligible": 943,
-  "errors": 98,
+  "done": 50,
+  "eligible": 952,
+  "errors": 56,
   "planned": 188,
   "requests": 149,
   "statuses": {
-   "error": 71,
-   "not_found": 2,
-   "pending": 1,
-   "scanned": 782,
-   "too_large": 87
+   "error": 69,
+   "not_found": 3,
+   "pending": 24,
+   "scanned": 777,
+   "too_large": 79
   },
   "stopped": "request budget for this run is used up",
   "unprocessed": 0
