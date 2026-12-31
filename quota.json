@@ -1,7 +1,7 @@
 {
   "day": "2026-12-31",
   "reserved": 150,
-  "runId": "52875942461-1",
-  "settled": true,
-  "spent": 150
+  "runId": "52964470306-1",
+  "settled": false,
+  "spent": 300
 }
