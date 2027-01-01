@@ -2,6 +2,6 @@
   "day": "2027-01-01",
   "reserved": 150,
   "runId": "53104909919-1",
-  "settled": false,
+  "settled": true,
   "spent": 150
 }
